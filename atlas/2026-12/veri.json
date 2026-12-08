@@ -1,0 +1,496 @@
+{
+ "surum": 1,
+ "id": "2026-12",
+ "tarih": "2026-12-08",
+ "pdf": "ATLAS_2026-12.pdf",
+ "sayfa": 6,
+ "tr": {
+  "etiket": "Türkiye Ekonomik Görünüm · Aralık 2026 · 8 Aralık 2026 itibarıyla yayımlanan veriler",
+  "manset": "Ekonomi büyüyor, ama sektörler belirgin biçimde ayrışıyor. Kasımda aylık enflasyon yavaşladı, yıllık oran yeniden yükseldi; imalatta daralma sürüyor, ithalat ihracattan hızlı artıyor.",
+  "dort": [
+   {
+    "deger": "%30,08",
+    "ad": "Yıllık TÜFE · Kasım",
+    "not": "Ekim %29,77"
+   },
+   {
+    "deger": "%3,0",
+    "ad": "GSYH büyümesi · III. çeyrek",
+    "not": "Çeyreklik %0,6"
+   },
+   {
+    "deger": "46,8",
+    "ad": "İmalat PMI · Kasım",
+    "not": "Ekim 47,3 · 50 eşiğinin altında"
+   },
+   {
+    "deger": "−10,43",
+    "ad": "Dış ticaret açığı · Kasım (milyar $)",
+    "not": "Yıllık %30,2 genişledi"
+   }
+  ],
+  "kapsam": "Her göstergenin en son yayımlanmış dönemi kullanıldı; bu yüzden göstergeler Kasım, Ekim ya da 2026 üçüncü çeyreğe ait olabilir.",
+  "bolumler": [
+   {
+    "no": "01 · Enflasyon ve üretici maliyetleri",
+    "baslik": "Aylık hız yavaşladı, yıllık oran yükseldi",
+    "genis": true,
+    "bloklar": [
+     {
+      "tur": "metin",
+      "metin": "Kasımda tüketici fiyatları aylık %1,11, üretici fiyatları %1,31 arttı. İki endekste de aylık artış hızı Ekim’e göre yavaşladı. Buna karşılık yıllık TÜFE %29,77’den %30,08’e, Yİ-ÜFE %27,41’den %28,00’e yükseldi."
+     },
+     {
+      "tur": "tablo",
+      "basliklar": [
+       "Gösterge · Kasım 2026",
+       "Aylık",
+       "Yıllık",
+       "Yılbaşından beri"
+      ],
+      "satirlar": [
+       [
+        "TÜFE",
+        "%1,11",
+        "%30,08",
+        "%28,94"
+       ],
+       [
+        "Yİ-ÜFE",
+        "%1,31",
+        "%28,00",
+        "%27,05"
+       ],
+       [
+        "İTO İstanbul TÜFE",
+        "%1,09",
+        "%32,32",
+        "%30,72"
+       ]
+      ]
+     },
+     {
+      "tur": "cubuklar",
+      "gruplar": [
+       {
+        "ad": "TÜFE · aylık",
+        "birim": "%",
+        "ondalik": 2,
+        "ogeler": [
+         [
+          "Ekim",
+          2.58
+         ],
+         [
+          "Kasım",
+          1.11
+         ]
+        ]
+       },
+       {
+        "ad": "Yİ-ÜFE · aylık",
+        "birim": "%",
+        "ondalik": 2,
+        "ogeler": [
+         [
+          "Ekim",
+          1.65
+         ],
+         [
+          "Kasım",
+          1.31
+         ]
+        ]
+       },
+       {
+        "ad": "TÜFE · yıllık",
+        "birim": "%",
+        "ondalik": 2,
+        "ogeler": [
+         [
+          "Ekim",
+          29.77
+         ],
+         [
+          "Kasım",
+          30.08
+         ]
+        ]
+       },
+       {
+        "ad": "Yİ-ÜFE · yıllık",
+        "birim": "%",
+        "ondalik": 2,
+        "ogeler": [
+         [
+          "Ekim",
+          27.41
+         ],
+         [
+          "Kasım",
+          28.0
+         ]
+        ]
+       },
+       {
+        "ad": "TÜFE ana harcama grupları · yıllık, Kasım",
+        "birim": "%",
+        "ondalik": 2,
+        "ogeler": [
+         [
+          "Gıda ve alkolsüz içecekler",
+          31.5
+         ],
+         [
+          "Ulaştırma",
+          35.03
+         ],
+         [
+          "Konut, su, elektrik, gaz",
+          39.82
+         ]
+        ]
+       },
+       {
+        "ad": "Üretici fiyatları · yıllık, Kasım",
+        "birim": "%",
+        "ondalik": 2,
+        "ogeler": [
+         [
+          "Yİ-ÜFE",
+          28.0
+         ],
+         [
+          "İmalat sanayi",
+          29.14
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "tur": "metin",
+      "metin": "Konut ve enerjiyle ilgili harcamalardaki %39,82’lik artış, hanehalkı bütçesindeki baskının sürdüğünü gösteriyor. İSO’nun sektörel PMI araştırmasında ağaç ve kâğıt ürünleri, Kasımda üretim düşüşünün en belirgin hissedildiği sektörler arasında; bu sektörde maliyet ve talep birlikte izlenmeli."
+     },
+     {
+      "tur": "not",
+      "metin": "İTO ve TÜİK endeksleri farklı kapsam ve yöntemle hesaplanır; biri diğerinin yerine kullanılmamalı."
+     },
+     {
+      "tur": "yonetici",
+      "metin": "Fiyatlama kararlarında genel TÜFE’yi değil, kendi girdi sepetinizi, işçilik, enerji ve finansman maliyetlerinizi esas alın."
+     }
+    ]
+   },
+   {
+    "no": "02 · Büyüme ve reel sektör",
+    "baslik": "Büyüme sürüyor, yatırım ve imalat zayıf",
+    "bloklar": [
+     {
+      "tur": "metin",
+      "metin": "GSYH üçüncü çeyrekte geçen yılın aynı dönemine göre %3,0 büyüdü; mevsim ve takvim etkilerinden arındırılmış olarak önceki çeyreğe göre %0,6 arttı. Tarım %19,0 ile öne çıktı, sanayi %1,8’de kaldı; finans ve sigorta %2,3, inşaat %2,0 daraldı."
+     },
+     {
+      "tur": "tablo",
+      "basliklar": [
+       "Harcama bileşeni · III. çeyrek",
+       "Yıllık değişim"
+      ],
+      "satirlar": [
+       [
+        "Hanehalkı tüketimi",
+        "+%2,9"
+       ],
+       [
+        "Gayrisafi sabit sermaye oluşumu",
+        "−%1,0"
+       ],
+       [
+        "Mal ve hizmet ihracatı",
+        "−%0,6"
+       ],
+       [
+        "Mal ve hizmet ithalatı",
+        "−%4,9"
+       ]
+      ]
+     },
+     {
+      "tur": "cubuklar",
+      "gruplar": [
+       {
+        "ad": "Faaliyet kolları · yıllık",
+        "birim": "%",
+        "ondalik": 1,
+        "ogeler": [
+         [
+          "Tarım",
+          19.0
+         ],
+         [
+          "Sanayi",
+          1.8
+         ],
+         [
+          "Ticaret, ulaştırma, konaklama",
+          1.4
+         ],
+         [
+          "İnşaat",
+          -2.0
+         ],
+         [
+          "Finans ve sigorta",
+          -2.3
+         ]
+        ],
+        "isaretli": true
+       },
+       {
+        "ad": "İSO imalat PMI",
+        "birim": "",
+        "ondalik": 1,
+        "ogeler": [
+         [
+          "Ekim",
+          47.3
+         ],
+         [
+          "Kasım",
+          46.8
+         ]
+        ],
+        "maks": 60,
+        "esik": 50
+       }
+      ]
+     },
+     {
+      "tur": "metin",
+      "metin": "İmalat PMI 46,8 ile 50 eşiğinin altında; daralma 32’nci ayına ulaştı. Yeni siparişlerdeki zayıflık üretimi baskılıyor, firmalar istihdam, satın alma ve stoklarını azaltıyor."
+     },
+     {
+      "tur": "not",
+      "metin": "Yıllık büyüme geçen yılın aynı çeyreğine, çeyreklik büyüme mevsim ve takvim etkilerinden arındırılmış önceki çeyreğe göredir; aynı seri gibi okunmamalı."
+     },
+     {
+      "tur": "yonetici",
+      "metin": "Sipariş ve kapasite planlamasında temkinli olun. Yatırımdaki gerileme yalnız bugünkü talebi değil, yarının kapasitesini ve verimliliğini de ilgilendirir."
+     }
+    ]
+   },
+   {
+    "no": "03 · Dış ticaret",
+    "baslik": "İthalat ihracattan hızlı arttı, açık genişledi",
+    "bloklar": [
+     {
+      "tur": "mini",
+      "ogeler": [
+       {
+        "deger": "24,56",
+        "ad": "İhracat, milyar $ · +%9,1"
+       },
+       {
+        "deger": "34,99",
+        "ad": "İthalat, milyar $ · +%14,7"
+       },
+       {
+        "deger": "−10,43",
+        "ad": "Dış ticaret dengesi, milyar $",
+        "vurgu": true
+       },
+       {
+        "deger": "%70,2",
+        "ad": "İhracatın ithalatı karşılama oranı"
+       }
+      ]
+     },
+     {
+      "tur": "cubuklar",
+      "gruplar": [
+       {
+        "ad": "Yıllık artış · Kasım",
+        "birim": "%",
+        "ondalik": 1,
+        "ogeler": [
+         [
+          "İhracat",
+          9.1
+         ],
+         [
+          "İthalat",
+          14.7
+         ]
+        ]
+       },
+       {
+        "ad": "Karşılama oranı",
+        "birim": "%",
+        "ondalik": 1,
+        "ogeler": [
+         [
+          "Kasım 2025",
+          73.8
+         ],
+         [
+          "Kasım 2026",
+          70.2
+         ]
+        ],
+        "maks": 100
+       }
+      ]
+     },
+     {
+      "tur": "metin",
+      "metin": "Kasımda ithalatın ihracattan 5,6 puan daha hızlı artması, aylık açığın yıllık %30,2 genişlemesinde belirleyici oldu. Ocak–Kasım döneminde ihracat 261,4, ithalat 349,5 milyar dolar; on bir aylık açık 88,1 milyar dolar."
+     },
+     {
+      "tur": "not",
+      "metin": "Tek aylık değişim kalıcı eğilim anlamına gelmez; enerji fiyatları, iç talep ve ihracat performansı belirleyici olacak. Değerler cari ABD doları cinsinden."
+     },
+     {
+      "tur": "yonetici",
+      "metin": "İthal girdiniz yüksekse kur ve tedarik maliyeti, ihracatçıysanız dış talep, fiyat rekabeti ve tahsilat öne çıkıyor. Bütçe ve nakit planına kur, enerji ve girdi fiyatı senaryoları birlikte girmeli."
+     }
+    ]
+   },
+   {
+    "no": "04 · İstihdam ve ekonomik güven",
+    "baslik": "Manşet işsizlik sakin, geniş tablo değil",
+    "genis": true,
+    "bloklar": [
+     {
+      "tur": "mini",
+      "ogeler": [
+       {
+        "deger": "%8,3",
+        "ad": "İşsizlik · Ekim"
+       },
+       {
+        "deger": "%48,5",
+        "ad": "İstihdam oranı"
+       },
+       {
+        "deger": "%52,8",
+        "ad": "İşgücüne katılım"
+       },
+       {
+        "deger": "%14,4",
+        "ad": "Genç işsizlik"
+       },
+       {
+        "deger": "%31,6",
+        "ad": "Atıl işgücü · Eylül %31,2",
+        "vurgu": true
+       }
+      ]
+     },
+     {
+      "tur": "cubuklar",
+      "gruplar": [
+       {
+        "ad": "Ekonomik güven · Kasım (100 = eşik)",
+        "birim": "",
+        "ondalik": 1,
+        "ogeler": [
+         [
+          "Perakende",
+          113.6
+         ],
+         [
+          "Hizmet",
+          109.9
+         ],
+         [
+          "Reel kesim",
+          101.3
+         ],
+         [
+          "Genel güven",
+          98.4
+         ],
+         [
+          "Tüketici",
+          86.8
+         ],
+         [
+          "İnşaat",
+          80.2
+         ]
+        ],
+        "maks": 130,
+        "esik": 100
+       },
+       {
+        "ad": "Atıl işgücü oranı",
+        "birim": "%",
+        "ondalik": 1,
+        "ogeler": [
+         [
+          "Eylül",
+          31.2
+         ],
+         [
+          "Ekim",
+          31.6
+         ]
+        ],
+        "maks": 40
+       }
+      ]
+     },
+     {
+      "tur": "metin",
+      "metin": "İşsizliğin %8,3 olması tek başına işgücü piyasasının rahat olduğu anlamına gelmiyor. İşsizleri, eksik istihdamı ve potansiyel işgücünü birlikte kapsayan atıl işgücü oranı %31,6’ya yükseldi; işgücü arzının tamamı etkin kullanılmıyor. Genç işsizlik %14,4."
+     },
+     {
+      "tur": "metin",
+      "metin": "Ekonomik güven endeksi Kasımda aylık %1,1 artarak 98,4’e çıktı, ama 100’ün altında kaldı. Hizmet (109,9) ve perakende (113,6) iyimser; tüketici (86,8) ve inşaat (80,2) karamsar. İyimserlik ekonominin geneline yayılmış değil."
+     },
+     {
+      "tur": "not",
+      "metin": "Güven göstergeleri endeks puanıdır, yüzde değildir; 100’ün üstü olumlu, altı olumsuz beklentiyi gösterir ve gerçekleşen üretim ya da satışı ölçmez."
+     },
+     {
+      "tur": "yonetici",
+      "metin": "Talep tahmininde tüketici güvenini gerçekleşen satış hacmiyle birlikte izleyin. Personel planını yalnız manşet işsizliğe değil, atıl işgücüne, ücret baskısına ve işgücü bulunabilirliğine bakarak yapın."
+     }
+    ]
+   }
+  ],
+  "izleme": {
+   "no": "05 · Para politikası ve izleme",
+   "baslik": "Önümüzdeki ay neyi izlemeli?",
+   "giris": "TCMB 22 Ekim’de bir hafta vadeli repo faizini %37’den %36’ya indirdi; 26 Kasım’da bir hafta vadeli repo ihalelerine geçici olarak ara verdi. Bu ara, politika faizinde yeni bir değişiklik anlamına gelmiyor; faiz ve likidite kararları ayrı okunmalı.",
+   "basliklar": [
+    "Gösterge",
+    "Neden izlenmeli?"
+   ],
+   "satirlar": [
+    [
+     "Aylık TÜFE ve Yİ-ÜFE",
+     "Dezenflasyonun kalıcılığı ve maliyet geçişkenliği"
+    ],
+    [
+     "İmalat PMI ve yeni siparişler",
+     "Sanayi üretimi ve şirket satışları için öncü sinyal"
+    ],
+    [
+     "Dış ticaret dengesi",
+     "Döviz ihtiyacı ve dış finansman görünümü"
+    ],
+    [
+     "İstihdam ve atıl işgücü",
+     "Talep, ücretler ve işgücü arzındaki değişim"
+    ],
+    [
+     "TCMB kararları ve likidite",
+     "Finansman maliyeti ve nakit akışı planlaması"
+    ]
+   ],
+   "genel": "Büyüme sürüyor, ama sanayi ve yatırım tarafı zayıf; dış ticaret açığı ve atıl işgücündeki artış kırılganlığın sürdüğünü gösteriyor. Öncelik; satış hacmi ile fiyat etkisini ayırmak, maliyet ve nakit akışını yakından izlemek, enerji, kur ve finansman risklerini senaryoyla değerlendirmek."
+  },
+  "kaynak": "Kaynaklar: TÜİK (TÜFE, Yİ-ÜFE, GSYH, işgücü, ekonomik güven), TCMB (politika faizi ve duyurular), T.C. Ticaret Bakanlığı (Kasım 2026 dış ticaret), İstanbul Sanayi Odası (imalat ve sektörel PMI), İstanbul Ticaret Odası (İstanbul TÜFE). Her gösterge için kaynak kuruluşun son yayımladığı dönem esas alındı. Bilgilendirme amaçlıdır; yatırım tavsiyesi değildir."
+ }
+}
