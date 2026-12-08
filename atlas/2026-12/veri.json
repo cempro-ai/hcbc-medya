@@ -6,6 +6,7 @@
  "sayfa": 6,
  "tr": {
   "etiket": "Türkiye Ekonomik Görünüm · Aralık 2026 · 8 Aralık 2026 itibarıyla yayımlanan veriler",
+  "kisa": "Ekonomi büyüyor, sektörler ayrışıyor.",
   "manset": "Ekonomi büyüyor, ama sektörler belirgin biçimde ayrışıyor. Kasımda aylık enflasyon yavaşladı, yıllık oran yeniden yükseldi; imalatta daralma sürüyor, ithalat ihracattan hızlı artıyor.",
   "dort": [
    {
@@ -492,5 +493,985 @@
    "genel": "Büyüme sürüyor, ama sanayi ve yatırım tarafı zayıf; dış ticaret açığı ve atıl işgücündeki artış kırılganlığın sürdüğünü gösteriyor. Öncelik; satış hacmi ile fiyat etkisini ayırmak, maliyet ve nakit akışını yakından izlemek, enerji, kur ve finansman risklerini senaryoyla değerlendirmek."
   },
   "kaynak": "Kaynaklar: TÜİK (TÜFE, Yİ-ÜFE, GSYH, işgücü, ekonomik güven), TCMB (politika faizi ve duyurular), T.C. Ticaret Bakanlığı (Kasım 2026 dış ticaret), İstanbul Sanayi Odası (imalat ve sektörel PMI), İstanbul Ticaret Odası (İstanbul TÜFE). Her gösterge için kaynak kuruluşun son yayımladığı dönem esas alındı. Bilgilendirme amaçlıdır; yatırım tavsiyesi değildir."
+ },
+ "en": {
+  "etiket": "Türkiye Economic Outlook · December 2026 · Data published as of 8 December 2026",
+  "kisa": "The economy is growing, but sectors are diverging.",
+  "manset": "The economy is growing, but sectors are clearly diverging. Monthly inflation slowed in November while the annual rate rose again; manufacturing is still contracting, and imports are growing faster than exports.",
+  "dort": [
+   {
+    "deger": "30.08%",
+    "ad": "Annual CPI · November",
+    "not": "October 29.77%"
+   },
+   {
+    "deger": "3.0%",
+    "ad": "GDP growth · Q3",
+    "not": "Quarter-on-quarter 0.6%"
+   },
+   {
+    "deger": "46.8",
+    "ad": "Manufacturing PMI · November",
+    "not": "October 47.3 · below the 50 threshold"
+   },
+   {
+    "deger": "−10.43",
+    "ad": "Trade deficit · November (US$ bn)",
+    "not": "Widened 30.2% year on year"
+   }
+  ],
+  "kapsam": "Each indicator uses its latest published period, so figures may refer to November, October or the third quarter of 2026.",
+  "bolumler": [
+   {
+    "no": "01 · Inflation and producer costs",
+    "baslik": "Monthly pace slowed, annual rate rose",
+    "genis": true,
+    "bloklar": [
+     {
+      "tur": "metin",
+      "metin": "In November consumer prices rose 1.11% month on month and producer prices 1.31%. Both indices slowed compared with October. Annual CPI, however, rose from 29.77% to 30.08%, and the domestic PPI from 27.41% to 28.00%."
+     },
+     {
+      "tur": "tablo",
+      "basliklar": [
+       "Indicator · November 2026",
+       "Monthly",
+       "Annual",
+       "Year to date"
+      ],
+      "satirlar": [
+       [
+        "CPI",
+        "1.11%",
+        "30.08%",
+        "28.94%"
+       ],
+       [
+        "Domestic PPI",
+        "1.31%",
+        "28.00%",
+        "27.05%"
+       ],
+       [
+        "ITO Istanbul CPI",
+        "1.09%",
+        "32.32%",
+        "30.72%"
+       ]
+      ]
+     },
+     {
+      "tur": "cubuklar",
+      "gruplar": [
+       {
+        "ad": "CPI · monthly",
+        "birim": "%",
+        "ondalik": 2,
+        "ogeler": [
+         [
+          "October",
+          2.58
+         ],
+         [
+          "November",
+          1.11
+         ]
+        ]
+       },
+       {
+        "ad": "Domestic PPI · monthly",
+        "birim": "%",
+        "ondalik": 2,
+        "ogeler": [
+         [
+          "October",
+          1.65
+         ],
+         [
+          "November",
+          1.31
+         ]
+        ]
+       },
+       {
+        "ad": "CPI · annual",
+        "birim": "%",
+        "ondalik": 2,
+        "ogeler": [
+         [
+          "October",
+          29.77
+         ],
+         [
+          "November",
+          30.08
+         ]
+        ]
+       },
+       {
+        "ad": "Domestic PPI · annual",
+        "birim": "%",
+        "ondalik": 2,
+        "ogeler": [
+         [
+          "October",
+          27.41
+         ],
+         [
+          "November",
+          28.0
+         ]
+        ]
+       },
+       {
+        "ad": "CPI main expenditure groups · annual, November",
+        "birim": "%",
+        "ondalik": 2,
+        "ogeler": [
+         [
+          "Food and non-alcoholic beverages",
+          31.5
+         ],
+         [
+          "Transport",
+          35.03
+         ],
+         [
+          "Housing, water, electricity, gas",
+          39.82
+         ]
+        ]
+       },
+       {
+        "ad": "Producer prices · annual, November",
+        "birim": "%",
+        "ondalik": 2,
+        "ogeler": [
+         [
+          "Domestic PPI",
+          28.0
+         ],
+         [
+          "Manufacturing",
+          29.14
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "tur": "metin",
+      "metin": "The 39.82% rise in housing and energy-related spending shows that pressure on household budgets persists. In the Istanbul Chamber of Industry’s sector PMI survey, wood and paper products were among the sectors where the fall in output was felt most in November; costs and demand need to be watched together in this sector."
+     },
+     {
+      "tur": "not",
+      "metin": "The ITO and TurkStat indices use different coverage and methods; one should not be used in place of the other."
+     },
+     {
+      "tur": "yonetici",
+      "metin": "Base pricing decisions on your own input basket, labour, energy and financing costs, not on headline CPI."
+     }
+    ]
+   },
+   {
+    "no": "02 · Growth and the real economy",
+    "baslik": "Growth continues, investment and manufacturing are weak",
+    "bloklar": [
+     {
+      "tur": "metin",
+      "metin": "GDP grew 3.0% in the third quarter compared with the same period last year and 0.6% on the previous quarter, adjusted for seasonal and calendar effects. Agriculture led with 19.0%, industry stayed at 1.8%; finance and insurance contracted 2.3% and construction 2.0%."
+     },
+     {
+      "tur": "tablo",
+      "basliklar": [
+       "Expenditure component · Q3",
+       "Annual change"
+      ],
+      "satirlar": [
+       [
+        "Household consumption",
+        "+2.9%"
+       ],
+       [
+        "Gross fixed capital formation",
+        "−1.0%"
+       ],
+       [
+        "Exports of goods and services",
+        "−0.6%"
+       ],
+       [
+        "Imports of goods and services",
+        "−4.9%"
+       ]
+      ]
+     },
+     {
+      "tur": "cubuklar",
+      "gruplar": [
+       {
+        "ad": "Economic activities · annual",
+        "birim": "%",
+        "ondalik": 1,
+        "ogeler": [
+         [
+          "Agriculture",
+          19.0
+         ],
+         [
+          "Industry",
+          1.8
+         ],
+         [
+          "Trade, transport, accommodation",
+          1.4
+         ],
+         [
+          "Construction",
+          -2.0
+         ],
+         [
+          "Finance and insurance",
+          -2.3
+         ]
+        ],
+        "isaretli": true
+       },
+       {
+        "ad": "ICI manufacturing PMI",
+        "birim": "",
+        "ondalik": 1,
+        "ogeler": [
+         [
+          "October",
+          47.3
+         ],
+         [
+          "November",
+          46.8
+         ]
+        ],
+        "maks": 60,
+        "esik": 50
+       }
+      ]
+     },
+     {
+      "tur": "metin",
+      "metin": "At 46.8 the manufacturing PMI is below the 50 threshold; the contraction has reached its 32nd month. Weak new orders are holding back output, and firms are cutting employment, purchasing and inventories."
+     },
+     {
+      "tur": "not",
+      "metin": "Annual growth compares with the same quarter of the previous year; quarterly growth compares with the previous quarter, adjusted for seasonal and calendar effects. They should not be read as the same series."
+     },
+     {
+      "tur": "yonetici",
+      "metin": "Be cautious in order and capacity planning. Falling investment affects not only today’s demand but tomorrow’s capacity and productivity."
+     }
+    ]
+   },
+   {
+    "no": "03 · Foreign trade",
+    "baslik": "Imports outpaced exports, the deficit widened",
+    "bloklar": [
+     {
+      "tur": "mini",
+      "ogeler": [
+       {
+        "deger": "24.56",
+        "ad": "Exports, US$ bn · +9.1%"
+       },
+       {
+        "deger": "34.99",
+        "ad": "Imports, US$ bn · +14.7%"
+       },
+       {
+        "deger": "−10.43",
+        "ad": "Trade balance, US$ bn",
+        "vurgu": true
+       },
+       {
+        "deger": "70.2%",
+        "ad": "Export-to-import coverage ratio"
+       }
+      ]
+     },
+     {
+      "tur": "cubuklar",
+      "gruplar": [
+       {
+        "ad": "Annual growth · November",
+        "birim": "%",
+        "ondalik": 1,
+        "ogeler": [
+         [
+          "Exports",
+          9.1
+         ],
+         [
+          "Imports",
+          14.7
+         ]
+        ]
+       },
+       {
+        "ad": "Coverage ratio",
+        "birim": "%",
+        "ondalik": 1,
+        "ogeler": [
+         [
+          "November 2025",
+          73.8
+         ],
+         [
+          "November 2026",
+          70.2
+         ]
+        ],
+        "maks": 100
+       }
+      ]
+     },
+     {
+      "tur": "metin",
+      "metin": "Imports growing 5.6 points faster than exports in November was the main reason the monthly deficit widened 30.2% year on year. In January–November exports reached US$261.4 bn and imports US$349.5 bn; the eleven-month deficit is US$88.1 bn."
+     },
+     {
+      "tur": "not",
+      "metin": "A single month’s change does not make a lasting trend; energy prices, domestic demand and export performance will be decisive. Values are in current US dollars."
+     },
+     {
+      "tur": "yonetici",
+      "metin": "If your imported inputs are high, currency and supply costs come first; if you export, external demand, price competition and collections do. Budgets and cash plans should include currency, energy and input-price scenarios together."
+     }
+    ]
+   },
+   {
+    "no": "04 · Employment and economic confidence",
+    "baslik": "Headline unemployment is calm, the wider picture is not",
+    "genis": true,
+    "bloklar": [
+     {
+      "tur": "mini",
+      "ogeler": [
+       {
+        "deger": "8.3%",
+        "ad": "Unemployment · October"
+       },
+       {
+        "deger": "48.5%",
+        "ad": "Employment rate"
+       },
+       {
+        "deger": "52.8%",
+        "ad": "Labour force participation"
+       },
+       {
+        "deger": "14.4%",
+        "ad": "Youth unemployment"
+       },
+       {
+        "deger": "31.6%",
+        "ad": "Labour underutilisation · September 31.2%",
+        "vurgu": true
+       }
+      ]
+     },
+     {
+      "tur": "cubuklar",
+      "gruplar": [
+       {
+        "ad": "Economic confidence · November (100 = threshold)",
+        "birim": "",
+        "ondalik": 1,
+        "ogeler": [
+         [
+          "Retail",
+          113.6
+         ],
+         [
+          "Services",
+          109.9
+         ],
+         [
+          "Real sector",
+          101.3
+         ],
+         [
+          "Overall",
+          98.4
+         ],
+         [
+          "Consumer",
+          86.8
+         ],
+         [
+          "Construction",
+          80.2
+         ]
+        ],
+        "maks": 130,
+        "esik": 100
+       },
+       {
+        "ad": "Labour underutilisation rate",
+        "birim": "%",
+        "ondalik": 1,
+        "ogeler": [
+         [
+          "September",
+          31.2
+         ],
+         [
+          "October",
+          31.6
+         ]
+        ],
+        "maks": 40
+       }
+      ]
+     },
+     {
+      "tur": "metin",
+      "metin": "An unemployment rate of 8.3% does not by itself mean the labour market is comfortable. The labour underutilisation rate, which covers the unemployed, time-related underemployment and the potential labour force, rose to 31.6%; labour supply is not being used in full. Youth unemployment is 14.4%."
+     },
+     {
+      "tur": "metin",
+      "metin": "The economic confidence index rose 1.1% month on month to 98.4 in November but stayed below 100. Services (109.9) and retail (113.6) are optimistic; consumers (86.8) and construction (80.2) are pessimistic. The optimism has not spread across the economy."
+     },
+     {
+      "tur": "not",
+      "metin": "Confidence indicators are index points, not percentages; above 100 signals positive and below 100 negative expectations, and they do not measure actual output or sales."
+     },
+     {
+      "tur": "yonetici",
+      "metin": "Track consumer confidence alongside actual sales volume in demand forecasts. Plan staffing on labour underutilisation, wage pressure and labour availability, not on headline unemployment alone."
+     }
+    ]
+   }
+  ],
+  "izleme": {
+   "no": "05 · Monetary policy and what to watch",
+   "baslik": "What to watch next month",
+   "giris": "On 22 October the CBRT cut the one-week repo rate from 37% to 36%; on 26 November it temporarily paused one-week repo auctions. The pause does not mean a new change in the policy rate; rate and liquidity decisions should be read separately.",
+   "basliklar": [
+    "Indicator",
+    "Why it matters"
+   ],
+   "satirlar": [
+    [
+     "Monthly CPI and domestic PPI",
+     "Persistence of disinflation and cost pass-through"
+    ],
+    [
+     "Manufacturing PMI and new orders",
+     "Leading signal for industrial output and company sales"
+    ],
+    [
+     "Trade balance",
+     "FX needs and external financing outlook"
+    ],
+    [
+     "Employment and labour underutilisation",
+     "Changes in demand, wages and labour supply"
+    ],
+    [
+     "CBRT decisions and liquidity",
+     "Financing costs and cash-flow planning"
+    ]
+   ],
+   "genel": "Growth continues, but industry and investment are weak; the wider trade deficit and rising labour underutilisation show that fragility persists. The priority is to separate volume from price effects in sales, watch costs and cash flow closely, and assess energy, currency and financing risks through scenarios."
+  },
+  "kaynak": "Sources: TurkStat (CPI, domestic PPI, GDP, labour force, economic confidence), CBRT (policy rate and announcements), Ministry of Trade (November 2026 foreign trade), Istanbul Chamber of Industry (manufacturing and sector PMI), Istanbul Chamber of Commerce (Istanbul CPI). Each indicator uses the latest period published by its source. For information only; not investment advice."
+ },
+ "ar": {
+  "etiket": "آفاق الاقتصاد التركي · ديسمبر 2026 · بيانات منشورة حتى 8 ديسمبر 2026",
+  "kisa": "الاقتصاد ينمو، لكن القطاعات تتباعد.",
+  "manset": "الاقتصاد ينمو، لكن القطاعات تتباعد بوضوح. تباطأ التضخم الشهري في نوفمبر بينما عاد المعدل السنوي إلى الارتفاع؛ ولا يزال قطاع التصنيع في انكماش، والواردات تنمو أسرع من الصادرات.",
+  "dort": [
+   {
+    "deger": "30.08%",
+    "ad": "التضخم السنوي لأسعار المستهلك · نوفمبر",
+    "not": "أكتوبر 29.77%"
+   },
+   {
+    "deger": "3.0%",
+    "ad": "نمو الناتج المحلي · الربع الثالث",
+    "not": "على أساس ربعي 0.6%"
+   },
+   {
+    "deger": "46.8",
+    "ad": "مؤشر مديري المشتريات الصناعي · نوفمبر",
+    "not": "أكتوبر 47.3 · دون عتبة 50"
+   },
+   {
+    "deger": "−10.43",
+    "ad": "العجز التجاري · نوفمبر (مليار دولار)",
+    "not": "اتسع 30.2% على أساس سنوي"
+   }
+  ],
+  "kapsam": "استُخدمت آخر فترة منشورة لكل مؤشر، لذا قد تعود الأرقام إلى نوفمبر أو أكتوبر أو الربع الثالث من 2026.",
+  "bolumler": [
+   {
+    "no": "01 · التضخم وتكاليف المنتجين",
+    "baslik": "تباطأ الإيقاع الشهري وارتفع المعدل السنوي",
+    "genis": true,
+    "bloklar": [
+     {
+      "tur": "metin",
+      "metin": "ارتفعت أسعار المستهلك في نوفمبر بنسبة 1.11% على أساس شهري، وأسعار المنتجين بنسبة 1.31%. وتباطأ المؤشران مقارنة بأكتوبر. لكن التضخم السنوي لأسعار المستهلك ارتفع من 29.77% إلى 30.08%، ومؤشر أسعار المنتجين المحلي من 27.41% إلى 28.00%."
+     },
+     {
+      "tur": "tablo",
+      "basliklar": [
+       "المؤشر · نوفمبر 2026",
+       "شهري",
+       "سنوي",
+       "منذ بداية العام"
+      ],
+      "satirlar": [
+       [
+        "أسعار المستهلك",
+        "1.11%",
+        "30.08%",
+        "28.94%"
+       ],
+       [
+        "أسعار المنتجين المحلية",
+        "1.31%",
+        "28.00%",
+        "27.05%"
+       ],
+       [
+        "أسعار المستهلك في إسطنبول (غرفة التجارة)",
+        "1.09%",
+        "32.32%",
+        "30.72%"
+       ]
+      ]
+     },
+     {
+      "tur": "cubuklar",
+      "gruplar": [
+       {
+        "ad": "أسعار المستهلك · شهري",
+        "birim": "%",
+        "ondalik": 2,
+        "ogeler": [
+         [
+          "أكتوبر",
+          2.58
+         ],
+         [
+          "نوفمبر",
+          1.11
+         ]
+        ]
+       },
+       {
+        "ad": "أسعار المنتجين · شهري",
+        "birim": "%",
+        "ondalik": 2,
+        "ogeler": [
+         [
+          "أكتوبر",
+          1.65
+         ],
+         [
+          "نوفمبر",
+          1.31
+         ]
+        ]
+       },
+       {
+        "ad": "أسعار المستهلك · سنوي",
+        "birim": "%",
+        "ondalik": 2,
+        "ogeler": [
+         [
+          "أكتوبر",
+          29.77
+         ],
+         [
+          "نوفمبر",
+          30.08
+         ]
+        ]
+       },
+       {
+        "ad": "أسعار المنتجين · سنوي",
+        "birim": "%",
+        "ondalik": 2,
+        "ogeler": [
+         [
+          "أكتوبر",
+          27.41
+         ],
+         [
+          "نوفمبر",
+          28.0
+         ]
+        ]
+       },
+       {
+        "ad": "مجموعات الإنفاق الرئيسية · سنوي، نوفمبر",
+        "birim": "%",
+        "ondalik": 2,
+        "ogeler": [
+         [
+          "الأغذية والمشروبات غير الكحولية",
+          31.5
+         ],
+         [
+          "النقل",
+          35.03
+         ],
+         [
+          "السكن والماء والكهرباء والغاز",
+          39.82
+         ]
+        ]
+       },
+       {
+        "ad": "أسعار المنتجين · سنوي، نوفمبر",
+        "birim": "%",
+        "ondalik": 2,
+        "ogeler": [
+         [
+          "أسعار المنتجين المحلية",
+          28.0
+         ],
+         [
+          "الصناعة التحويلية",
+          29.14
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "tur": "metin",
+      "metin": "يُظهر ارتفاع الإنفاق المرتبط بالسكن والطاقة بنسبة 39.82% أن الضغط على ميزانيات الأسر مستمر. وفي مسح مؤشر مديري المشتريات القطاعي لغرفة صناعة إسطنبول، كانت منتجات الخشب والورق بين القطاعات التي شهدت أوضح تراجع في الإنتاج في نوفمبر؛ ويجب متابعة التكاليف والطلب معاً في هذا القطاع."
+     },
+     {
+      "tur": "not",
+      "metin": "يُحسب مؤشرا غرفة تجارة إسطنبول ومعهد الإحصاء التركي بنطاق ومنهجية مختلفين؛ فلا يُستخدم أحدهما بدل الآخر."
+     },
+     {
+      "tur": "yonetici",
+      "metin": "ابنوا قرارات التسعير على سلة مدخلاتكم وتكاليف العمالة والطاقة والتمويل لديكم، لا على المؤشر العام لأسعار المستهلك."
+     }
+    ]
+   },
+   {
+    "no": "02 · النمو والقطاع الحقيقي",
+    "baslik": "النمو مستمر، والاستثمار والتصنيع ضعيفان",
+    "bloklar": [
+     {
+      "tur": "metin",
+      "metin": "نما الناتج المحلي الإجمالي في الربع الثالث بنسبة 3.0% مقارنة بالفترة نفسها من العام الماضي، و0.6% مقارنة بالربع السابق بعد تعديل الأثر الموسمي وأثر التقويم. تصدّرت الزراعة بنسبة 19.0%، وبقيت الصناعة عند 1.8%؛ وانكمش قطاع المال والتأمين 2.3% والبناء 2.0%."
+     },
+     {
+      "tur": "tablo",
+      "basliklar": [
+       "مكوّن الإنفاق · الربع الثالث",
+       "التغير السنوي"
+      ],
+      "satirlar": [
+       [
+        "استهلاك الأسر",
+        "+2.9%"
+       ],
+       [
+        "تكوين رأس المال الثابت الإجمالي",
+        "−1.0%"
+       ],
+       [
+        "صادرات السلع والخدمات",
+        "−0.6%"
+       ],
+       [
+        "واردات السلع والخدمات",
+        "−4.9%"
+       ]
+      ]
+     },
+     {
+      "tur": "cubuklar",
+      "gruplar": [
+       {
+        "ad": "الأنشطة الاقتصادية · سنوي",
+        "birim": "%",
+        "ondalik": 1,
+        "ogeler": [
+         [
+          "الزراعة",
+          19.0
+         ],
+         [
+          "الصناعة",
+          1.8
+         ],
+         [
+          "التجارة والنقل والإقامة",
+          1.4
+         ],
+         [
+          "البناء",
+          -2.0
+         ],
+         [
+          "المال والتأمين",
+          -2.3
+         ]
+        ],
+        "isaretli": true
+       },
+       {
+        "ad": "مؤشر مديري المشتريات الصناعي",
+        "birim": "",
+        "ondalik": 1,
+        "ogeler": [
+         [
+          "أكتوبر",
+          47.3
+         ],
+         [
+          "نوفمبر",
+          46.8
+         ]
+        ],
+        "maks": 60,
+        "esik": 50
+       }
+      ]
+     },
+     {
+      "tur": "metin",
+      "metin": "عند 46.8 يبقى مؤشر مديري المشتريات الصناعي دون عتبة 50؛ وبلغ الانكماش شهره الثاني والثلاثين. ضعف الطلبيات الجديدة يضغط على الإنتاج، والشركات تخفّض التوظيف والمشتريات والمخزون."
+     },
+     {
+      "tur": "not",
+      "metin": "النمو السنوي مقارنة بالربع نفسه من العام السابق، والنمو الربعي مقارنة بالربع السابق بعد تعديل الأثر الموسمي وأثر التقويم؛ فلا يُقرآن كسلسلة واحدة."
+     },
+     {
+      "tur": "yonetici",
+      "metin": "كونوا حذرين في تخطيط الطلبيات والطاقة الإنتاجية. تراجع الاستثمار لا يمسّ طلب اليوم فحسب، بل طاقة الغد وإنتاجيته أيضاً."
+     }
+    ]
+   },
+   {
+    "no": "03 · التجارة الخارجية",
+    "baslik": "الواردات سبقت الصادرات واتسع العجز",
+    "bloklar": [
+     {
+      "tur": "mini",
+      "ogeler": [
+       {
+        "deger": "24.56",
+        "ad": "الصادرات، مليار دولار · +9.1%"
+       },
+       {
+        "deger": "34.99",
+        "ad": "الواردات، مليار دولار · +14.7%"
+       },
+       {
+        "deger": "−10.43",
+        "ad": "الميزان التجاري، مليار دولار",
+        "vurgu": true
+       },
+       {
+        "deger": "70.2%",
+        "ad": "نسبة تغطية الصادرات للواردات"
+       }
+      ]
+     },
+     {
+      "tur": "cubuklar",
+      "gruplar": [
+       {
+        "ad": "النمو السنوي · نوفمبر",
+        "birim": "%",
+        "ondalik": 1,
+        "ogeler": [
+         [
+          "الصادرات",
+          9.1
+         ],
+         [
+          "الواردات",
+          14.7
+         ]
+        ]
+       },
+       {
+        "ad": "نسبة التغطية",
+        "birim": "%",
+        "ondalik": 1,
+        "ogeler": [
+         [
+          "نوفمبر 2025",
+          73.8
+         ],
+         [
+          "نوفمبر 2026",
+          70.2
+         ]
+        ],
+        "maks": 100
+       }
+      ]
+     },
+     {
+      "tur": "metin",
+      "metin": "كان نمو الواردات أسرع من الصادرات بـ5.6 نقطة في نوفمبر السببَ الرئيسي في اتساع العجز الشهري بنسبة 30.2% على أساس سنوي. وفي الفترة من يناير إلى نوفمبر بلغت الصادرات 261.4 مليار دولار والواردات 349.5 مليار دولار؛ وبلغ عجز الأشهر الأحد عشر 88.1 مليار دولار."
+     },
+     {
+      "tur": "not",
+      "metin": "تغيّر شهر واحد لا يعني اتجاهاً دائماً؛ ستكون أسعار الطاقة والطلب المحلي وأداء الصادرات حاسمة. القيم بالدولار الأمريكي الجاري."
+     },
+     {
+      "tur": "yonetici",
+      "metin": "إن كانت مدخلاتكم المستوردة مرتفعة فالأولوية لمخاطر الصرف وتكاليف التوريد، وإن كنتم مصدّرين فللطلب الخارجي ومنافسة الأسعار والتحصيل. ويجب أن تتضمن الموازنة وخطة النقد سيناريوهات الصرف والطاقة وأسعار المدخلات معاً."
+     }
+    ]
+   },
+   {
+    "no": "04 · التوظيف والثقة الاقتصادية",
+    "baslik": "البطالة المعلنة هادئة، والصورة الأوسع ليست كذلك",
+    "genis": true,
+    "bloklar": [
+     {
+      "tur": "mini",
+      "ogeler": [
+       {
+        "deger": "8.3%",
+        "ad": "البطالة · أكتوبر"
+       },
+       {
+        "deger": "48.5%",
+        "ad": "معدل التوظيف"
+       },
+       {
+        "deger": "52.8%",
+        "ad": "المشاركة في القوى العاملة"
+       },
+       {
+        "deger": "14.4%",
+        "ad": "بطالة الشباب"
+       },
+       {
+        "deger": "31.6%",
+        "ad": "القوى العاملة غير المستغلة · سبتمبر 31.2%",
+        "vurgu": true
+       }
+      ]
+     },
+     {
+      "tur": "cubuklar",
+      "gruplar": [
+       {
+        "ad": "الثقة الاقتصادية · نوفمبر (100 = العتبة)",
+        "birim": "",
+        "ondalik": 1,
+        "ogeler": [
+         [
+          "التجزئة",
+          113.6
+         ],
+         [
+          "الخدمات",
+          109.9
+         ],
+         [
+          "القطاع الحقيقي",
+          101.3
+         ],
+         [
+          "الثقة العامة",
+          98.4
+         ],
+         [
+          "المستهلك",
+          86.8
+         ],
+         [
+          "البناء",
+          80.2
+         ]
+        ],
+        "maks": 130,
+        "esik": 100
+       },
+       {
+        "ad": "معدل القوى العاملة غير المستغلة",
+        "birim": "%",
+        "ondalik": 1,
+        "ogeler": [
+         [
+          "سبتمبر",
+          31.2
+         ],
+         [
+          "أكتوبر",
+          31.6
+         ]
+        ],
+        "maks": 40
+       }
+      ]
+     },
+     {
+      "tur": "metin",
+      "metin": "معدل بطالة عند 8.3% لا يعني وحده أن سوق العمل مريح. فمعدل القوى العاملة غير المستغلة، الذي يشمل العاطلين والعمالة الناقصة والقوى العاملة المحتملة، ارتفع إلى 31.6%؛ أي أن عرض العمل لا يُستغل بالكامل. وبطالة الشباب 14.4%."
+     },
+     {
+      "tur": "metin",
+      "metin": "ارتفع مؤشر الثقة الاقتصادية في نوفمبر 1.1% على أساس شهري إلى 98.4، لكنه بقي دون 100. الخدمات (109.9) والتجزئة (113.6) متفائلتان؛ والمستهلك (86.8) والبناء (80.2) متشائمان. التفاؤل لم يعمّ الاقتصاد."
+     },
+     {
+      "tur": "not",
+      "metin": "مؤشرات الثقة نقاط مؤشر وليست نسباً مئوية؛ ما فوق 100 يدل على توقعات إيجابية وما دونه على توقعات سلبية، ولا تقيس الإنتاج أو المبيعات الفعلية."
+     },
+     {
+      "tur": "yonetici",
+      "metin": "تابعوا ثقة المستهلك إلى جانب حجم المبيعات الفعلي في توقعات الطلب. وخطّطوا للتوظيف بالنظر إلى القوى العاملة غير المستغلة وضغط الأجور وتوافر العمالة، لا إلى البطالة المعلنة وحدها."
+     }
+    ]
+   }
+  ],
+  "izleme": {
+   "no": "05 · السياسة النقدية وما يجب متابعته",
+   "baslik": "ماذا نتابع في الشهر المقبل؟",
+   "giris": "خفّض البنك المركزي التركي في 22 أكتوبر سعر الريبو لأسبوع من 37% إلى 36%، وفي 26 نوفمبر أوقف مزادات الريبو لأسبوع مؤقتاً. هذا التوقف لا يعني تغييراً جديداً في سعر الفائدة؛ وتُقرأ قرارات الفائدة والسيولة كلٌّ على حدة.",
+   "basliklar": [
+    "المؤشر",
+    "لماذا نتابعه؟"
+   ],
+   "satirlar": [
+    [
+     "أسعار المستهلك والمنتجين الشهرية",
+     "استمرار تراجع التضخم وانتقال التكاليف"
+    ],
+    [
+     "مؤشر مديري المشتريات والطلبيات الجديدة",
+     "إشارة مبكرة للإنتاج الصناعي ومبيعات الشركات"
+    ],
+    [
+     "الميزان التجاري",
+     "الحاجة إلى العملة الأجنبية وآفاق التمويل الخارجي"
+    ],
+    [
+     "التوظيف والقوى العاملة غير المستغلة",
+     "التغير في الطلب والأجور وعرض العمل"
+    ],
+    [
+     "قرارات البنك المركزي والسيولة",
+     "تكلفة التمويل وتخطيط التدفق النقدي"
+    ]
+   ],
+   "genel": "النمو مستمر، لكن الصناعة والاستثمار ضعيفان؛ واتساع العجز التجاري وارتفاع القوى العاملة غير المستغلة يدلّان على استمرار الهشاشة. الأولوية: فصل أثر الحجم عن أثر السعر في المبيعات، ومتابعة التكاليف والتدفق النقدي عن قرب، وتقييم مخاطر الطاقة والصرف والتمويل عبر السيناريوهات."
+  },
+  "kaynak": "المصادر: معهد الإحصاء التركي (أسعار المستهلك والمنتجين، الناتج المحلي، القوى العاملة، الثقة الاقتصادية)، البنك المركزي التركي (سعر الفائدة والإعلانات)، وزارة التجارة (التجارة الخارجية نوفمبر 2026)، غرفة صناعة إسطنبول (مؤشر مديري المشتريات الصناعي والقطاعي)، غرفة تجارة إسطنبول (أسعار المستهلك في إسطنبول). اعتُمدت آخر فترة نشرها المصدر لكل مؤشر. للعلم فقط؛ ليست نصيحة استثمارية."
  }
 }
