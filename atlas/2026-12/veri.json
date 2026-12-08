@@ -2,8 +2,12 @@
  "surum": 1,
  "id": "2026-12",
  "tarih": "2026-12-08",
- "pdf": "ATLAS_2026-12.pdf",
- "sayfa": 6,
+ "pdf": {
+  "tr": "ATLAS_2026-12_TR.pdf",
+  "en": "ATLAS_2026-12_EN.pdf",
+  "ar": "ATLAS_2026-12_AR.pdf"
+ },
+ "sayfa": 1,
  "tr": {
   "etiket": "Türkiye Ekonomik Görünüm · Aralık 2026 · 8 Aralık 2026 itibarıyla yayımlanan veriler",
   "kisa": "Ekonomi büyüyor, sektörler ayrışıyor.",
