@@ -2,8 +2,12 @@
  "surum": 1,
  "id": "2026-12",
  "tarih": "2026-12-08",
- "pdf": "ATLAS_2026-12.pdf",
- "sayfa": 6,
+ "pdf": {
+  "tr": "ATLAS_2026-12_TR.pdf",
+  "en": "ATLAS_2026-12_EN.pdf",
+  "ar": "ATLAS_2026-12_AR.pdf"
+ },
+ "sayfa": 1,
  "tr": {
   "etiket": "Türkiye Ekonomik Görünüm · Aralık 2026 · 8 Aralık 2026 itibarıyla yayımlanan veriler",
   "kisa": "Ekonomi büyüyor, sektörler ayrışıyor.",
@@ -179,7 +183,7 @@
      },
      {
       "tur": "yonetici",
-      "metin": "Fiyatlama kararlarında genel TÜFE’yi değil, kendi girdi sepetinizi, işçilik, enerji ve finansman maliyetlerinizi esas alın."
+      "metin": "Aylık fiyat artış hızı yavaşlıyor, yıllık enflasyon ise sınırlı da olsa yükseliyor. Fiyatlama kararlarında genel TÜFE’yi değil, kendi girdi sepetinizi, işçilik, enerji ve finansman maliyetlerinizi esas alın. Konut ve enerji kalemlerindeki baskı hanehalkı bütçesini sıkıştırıyor; talebin bu baskıdan nasıl etkilendiğini maliyetle birlikte izleyin."
      }
     ]
    },
@@ -276,7 +280,7 @@
      },
      {
       "tur": "yonetici",
-      "metin": "Sipariş ve kapasite planlamasında temkinli olun. Yatırımdaki gerileme yalnız bugünkü talebi değil, yarının kapasitesini ve verimliliğini de ilgilendirir."
+      "metin": "Talep koşullarındaki zayıflık, sipariş ve kapasite planlamasında temkinli bir yaklaşım gerektiriyor. Tüketim artarken yatırımın gerilemesi, büyümenin yatırım kanalıyla yeterince desteklenmediğini gösteriyor. Bu yüzden yatırımdaki düşüşü yalnız bugünkü talep açısından değil, yarının kapasitesi ve verimliliği açısından da izleyin; orta vadeli verimlilik yatırımlarının önemi artıyor."
      }
     ]
    },
@@ -352,7 +356,7 @@
      },
      {
       "tur": "yonetici",
-      "metin": "İthal girdiniz yüksekse kur ve tedarik maliyeti, ihracatçıysanız dış talep, fiyat rekabeti ve tahsilat öne çıkıyor. Bütçe ve nakit planına kur, enerji ve girdi fiyatı senaryoları birlikte girmeli."
+      "metin": "İthal girdi bağımlılığı yüksek işletmelerde kur ve tedarik maliyeti riski öne çıkıyor. İhracatçılar için dış talep, fiyat rekabeti ve tahsilat koşulları belirleyici. Karşılama oranındaki gerileme dış finansman ihtiyacı ve döviz likiditesi açısından izlenmeli. Bütçe ve nakit akışı planlarında kur, enerji ve girdi fiyatı senaryoları birlikte değerlendirilmeli."
      }
     ]
    },
@@ -455,7 +459,7 @@
      },
      {
       "tur": "yonetici",
-      "metin": "Talep tahmininde tüketici güvenini gerçekleşen satış hacmiyle birlikte izleyin. Personel planını yalnız manşet işsizliğe değil, atıl işgücüne, ücret baskısına ve işgücü bulunabilirliğine bakarak yapın."
+      "metin": "Talep tahmininde tüketici güvenini gerçekleşen satış hacmiyle birlikte izleyin; perakendedeki iyimser beklentinin satışa gerçekten yansıyıp yansımadığına bakın. Personel planını yalnız manşet işsizliğe dayandırmayın: atıl işgücü, ücret baskısı ve işgücü bulunabilirliği için tamamlayıcı bir gösterge. Genel güvendeki aylık yükseliş olumlu, ama tek başına geniş tabanlı bir toparlanma sinyali değil."
      }
     ]
    }
@@ -669,7 +673,7 @@
      },
      {
       "tur": "yonetici",
-      "metin": "Base pricing decisions on your own input basket, labour, energy and financing costs, not on headline CPI."
+      "metin": "The monthly pace of price increases is slowing, while annual inflation is edging up. Base pricing decisions on your own input basket, labour, energy and financing costs, not on headline CPI. Pressure from housing and energy is squeezing household budgets; track how demand responds to it alongside your costs."
      }
     ]
    },
@@ -766,7 +770,7 @@
      },
      {
       "tur": "yonetici",
-      "metin": "Be cautious in order and capacity planning. Falling investment affects not only today’s demand but tomorrow’s capacity and productivity."
+      "metin": "Weak demand calls for a cautious approach to order and capacity planning. Investment falling while consumption grows shows that growth is not being adequately supported through investment. Watch the decline in investment not only for today’s demand but for tomorrow’s capacity and productivity; medium-term productivity investments matter more."
      }
     ]
    },
@@ -842,7 +846,7 @@
      },
      {
       "tur": "yonetici",
-      "metin": "If your imported inputs are high, currency and supply costs come first; if you export, external demand, price competition and collections do. Budgets and cash plans should include currency, energy and input-price scenarios together."
+      "metin": "For businesses that rely heavily on imported inputs, currency and supply-cost risk comes first. For exporters, external demand, price competition and collection terms are decisive. The fall in the coverage ratio should be watched for external financing needs and FX liquidity. Budgets and cash-flow plans should weigh currency, energy and input-price scenarios together."
      }
     ]
    },
@@ -945,7 +949,7 @@
      },
      {
       "tur": "yonetici",
-      "metin": "Track consumer confidence alongside actual sales volume in demand forecasts. Plan staffing on labour underutilisation, wage pressure and labour availability, not on headline unemployment alone."
+      "metin": "In demand forecasts, track consumer confidence together with actual sales volume, and check whether optimistic retail expectations are really turning into sales. Do not base staffing plans on headline unemployment alone: labour underutilisation is a complementary indicator for wage pressure and labour availability. The monthly rise in overall confidence is positive, but on its own it is not a broad-based recovery signal."
      }
     ]
    }
@@ -1159,7 +1163,7 @@
      },
      {
       "tur": "yonetici",
-      "metin": "ابنوا قرارات التسعير على سلة مدخلاتكم وتكاليف العمالة والطاقة والتمويل لديكم، لا على المؤشر العام لأسعار المستهلك."
+      "metin": "وتيرة ارتفاع الأسعار الشهرية تتباطأ، بينما يرتفع التضخم السنوي ارتفاعاً محدوداً. ابنوا قرارات التسعير على سلة مدخلاتكم وتكاليف العمالة والطاقة والتمويل لديكم، لا على المؤشر العام لأسعار المستهلك. ضغط بنود السكن والطاقة يضيّق ميزانيات الأسر؛ تابعوا أثر ذلك على الطلب إلى جانب تكاليفكم."
      }
     ]
    },
@@ -1256,7 +1260,7 @@
      },
      {
       "tur": "yonetici",
-      "metin": "كونوا حذرين في تخطيط الطلبيات والطاقة الإنتاجية. تراجع الاستثمار لا يمسّ طلب اليوم فحسب، بل طاقة الغد وإنتاجيته أيضاً."
+      "metin": "ضعف الطلب يستدعي نهجاً حذراً في تخطيط الطلبيات والطاقة الإنتاجية. تراجع الاستثمار مع نمو الاستهلاك يُظهر أن النمو لا يحظى بدعم كافٍ من قناة الاستثمار. لذا تابعوا تراجع الاستثمار لا من زاوية طلب اليوم فحسب، بل من زاوية طاقة الغد وإنتاجيته؛ فأهمية استثمارات الإنتاجية على المدى المتوسط تزداد."
      }
     ]
    },
@@ -1332,7 +1336,7 @@
      },
      {
       "tur": "yonetici",
-      "metin": "إن كانت مدخلاتكم المستوردة مرتفعة فالأولوية لمخاطر الصرف وتكاليف التوريد، وإن كنتم مصدّرين فللطلب الخارجي ومنافسة الأسعار والتحصيل. ويجب أن تتضمن الموازنة وخطة النقد سيناريوهات الصرف والطاقة وأسعار المدخلات معاً."
+      "metin": "في الشركات التي تعتمد كثيراً على مدخلات مستوردة، تتقدّم مخاطر الصرف وتكاليف التوريد. وبالنسبة للمصدّرين، فإن الطلب الخارجي ومنافسة الأسعار وشروط التحصيل حاسمة. ويجب متابعة تراجع نسبة التغطية من زاوية الحاجة إلى التمويل الخارجي وسيولة العملة الأجنبية. وينبغي أن تُقيَّم سيناريوهات الصرف والطاقة وأسعار المدخلات معاً في الموازنة وخطط التدفق النقدي."
      }
     ]
    },
@@ -1435,7 +1439,7 @@
      },
      {
       "tur": "yonetici",
-      "metin": "تابعوا ثقة المستهلك إلى جانب حجم المبيعات الفعلي في توقعات الطلب. وخطّطوا للتوظيف بالنظر إلى القوى العاملة غير المستغلة وضغط الأجور وتوافر العمالة، لا إلى البطالة المعلنة وحدها."
+      "metin": "في توقعات الطلب، تابعوا ثقة المستهلك مع حجم المبيعات الفعلي، وتحققوا مما إذا كانت التوقعات المتفائلة في التجزئة تتحول فعلاً إلى مبيعات. لا تبنوا خطط التوظيف على البطالة المعلنة وحدها: فالقوى العاملة غير المستغلة مؤشر مكمّل لضغط الأجور وتوافر العمالة. الارتفاع الشهري في الثقة العامة إيجابي، لكنه وحده ليس إشارة إلى تعافٍ واسع."
      }
     ]
    }
