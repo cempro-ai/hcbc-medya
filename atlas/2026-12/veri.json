@@ -462,10 +462,159 @@
       "metin": "Talep tahmininde tüketici güvenini gerçekleşen satış hacmiyle birlikte izleyin; perakendedeki iyimser beklentinin satışa gerçekten yansıyıp yansımadığına bakın. Personel planını yalnız manşet işsizliğe dayandırmayın: atıl işgücü, ücret baskısı ve işgücü bulunabilirliği için tamamlayıcı bir gösterge. Genel güvendeki aylık yükseliş olumlu, ama tek başına geniş tabanlı bir toparlanma sinyali değil."
      }
     ]
+   },
+   {
+    "no": "05 · Merkez Bankası rezervleri",
+    "baslik": "Rezervler hızla eriyor, yerini swap dolduruyor",
+    "genis": true,
+    "rezerv": true,
+    "bloklar": [
+     {
+      "tur": "tablo",
+      "basliklar": [
+       "Seviye, milyar $",
+       "Yılbaşı",
+       "30 Ekim",
+       "27 Kasım"
+      ],
+      "satirlar": [
+       [
+        "Brüt rezerv",
+        "193,9",
+        "158,1",
+        "136,7"
+       ],
+       [
+        "· Altın",
+        "116,9",
+        "102,0",
+        "86,3"
+       ],
+       [
+        "· Döviz",
+        "77,0",
+        "56,1",
+        "50,3"
+       ],
+       [
+        "Net rezerv",
+        "79,8",
+        "38,0",
+        "27,1"
+       ],
+       [
+        "Swap hariç net",
+        "67,5",
+        "24,3",
+        "−0,1"
+       ]
+      ]
+     },
+     {
+      "tur": "tablo",
+      "basliklar": [
+       "Değişim, milyar $",
+       "Bir ayda",
+       "Yılbaşından beri"
+      ],
+      "satirlar": [
+       [
+        "Brüt rezerv",
+        "−21,4",
+        "−57,2"
+       ],
+       [
+        "· Altın",
+        "−15,7",
+        "−30,6"
+       ],
+       [
+        "· Döviz",
+        "−5,8",
+        "−26,7"
+       ],
+       [
+        "Net rezerv",
+        "−10,9",
+        "−52,7"
+       ],
+       [
+        "Swap hariç net",
+        "−24,4",
+        "−67,6"
+       ]
+      ]
+     },
+     {
+      "tur": "cubuklar",
+      "gruplar": [
+       {
+        "ad": "Brüt rezerv (milyar $)",
+        "birim": "",
+        "ondalik": 1,
+        "ogeler": [
+         [
+          "Yılbaşı",
+          193.9
+         ],
+         [
+          "30 Ekim",
+          158.1
+         ],
+         [
+          "27 Kasım",
+          136.7
+         ]
+        ],
+        "maks": 220
+       },
+       {
+        "ad": "Swap hariç net rezerv (milyar $)",
+        "birim": "",
+        "ondalik": 1,
+        "ogeler": [
+         [
+          "Yılbaşı",
+          67.5
+         ],
+         [
+          "30 Ekim",
+          24.3
+         ],
+         [
+          "27 Kasım",
+          -0.1
+         ]
+        ],
+        "maks": 80
+       }
+      ]
+     },
+     {
+      "tur": "metin",
+      "metin": "TCMB'nin brüt rezervi 27 Kasım'da 136,7 milyar dolara indi. Bir ay önce 158,1, yılbaşında 193,9 milyar dolardı; bu seviye Mayıs 2024'ten bu yana en düşüğü. Son bir aydaki 21,4 milyar dolarlık kaybın 15,7 milyar doları altın, 5,8 milyar doları döviz kaleminden geldi."
+     },
+     {
+      "tur": "metin",
+      "metin": "Asıl işaret swap hariç net rezervde. Yılbaşında 67,5, bir ay önce 24,3 milyar dolar olan bu kalem, kasımın son haftasında sıfırın hemen altına indi. Aynı hafta TCMB bankalardan swapla döviz almaya yeniden başladı; bu stok 27 Kasım'da 12,6 milyar dolara, aralığın ilk haftasında 18 milyar doların üstüne çıktı. 27 Kasım itibarıyla net rezervin neredeyse tamamı swaplardan oluşuyor. Merkez Bankası'nın dövizi tükenmiş değil, ama giderek ödünç dövize yaslanıyor."
+     },
+     {
+      "tur": "metin",
+      "metin": "TCMB 26 Kasım'da bir hafta vadeli repo ihalelerine ara verdi ve zorunlu karşılıklara ödediği faizi artırdı. Kanaatimizce bu adımlar, TL'yi pahalılaştırarak döviz talebini frenlemeyi amaçlıyor."
+     },
+     {
+      "tur": "not",
+      "metin": "Brüt, net, altın ve döviz rakamları TCMB verisidir. Swap hariç net rezervi TCMB yayımlamaz; net rezervden TCMB'nin swap yükümlülükleri düşülerek piyasada hesaplanır, kaynaklar arasında küçük farklar olabilir. Yılbaşı değeri 2025'in son haftalık verisidir (26 Aralık)."
+     },
+     {
+      "tur": "yonetici",
+      "metin": "Kur riski büyüdü. İlk çeyreğin ithalat ödemelerini ve döviz borcu taksitlerini en az iki kur senaryosuyla planlayın. TL finansman da pahalılaşıyor. Repo ihalelerinin durması bankaların TL fonlama maliyetini yükseltti; bu, kısa sürede kredi faizine ve vadeye yansıyabilir. Nakit planında finansman maliyetini yukarı yönlü sınayın. Döviz açığı olan şirketler korunma maliyetini bugünden hesaba katsın. Her perşembe açıklanan swap hariç net rezervi izleyin; eksi bölgede kalır ve brüt düşüş sürerse kur baskısı artar."
+     }
+    ]
    }
   ],
   "izleme": {
-   "no": "05 · Para politikası ve izleme",
+   "no": "06 · Para politikası ve izleme",
    "baslik": "Önümüzdeki ay neyi izlemeli?",
    "giris": "TCMB 22 Ekim’de bir hafta vadeli repo faizini %37’den %36’ya indirdi; 26 Kasım’da bir hafta vadeli repo ihalelerine geçici olarak ara verdi. Bu ara, politika faizinde yeni bir değişiklik anlamına gelmiyor; faiz ve likidite kararları ayrı okunmalı.",
    "basliklar": [
@@ -490,13 +639,17 @@
      "Talep, ücretler ve işgücü arzındaki değişim"
     ],
     [
+     "Swap hariç net rezerv (her perşembe)",
+     "Kur baskısı ve TCMB'nin döviz tamponu"
+    ],
+    [
      "TCMB kararları ve likidite",
      "Finansman maliyeti ve nakit akışı planlaması"
     ]
    ],
    "genel": "Büyüme sürüyor, ama sanayi ve yatırım tarafı zayıf; dış ticaret açığı ve atıl işgücündeki artış kırılganlığın sürdüğünü gösteriyor. Öncelik; satış hacmi ile fiyat etkisini ayırmak, maliyet ve nakit akışını yakından izlemek, enerji, kur ve finansman risklerini senaryoyla değerlendirmek."
   },
-  "kaynak": "Kaynaklar: TÜİK (TÜFE, Yİ-ÜFE, GSYH, işgücü, ekonomik güven), TCMB (politika faizi ve duyurular), T.C. Ticaret Bakanlığı (Kasım 2026 dış ticaret), İstanbul Sanayi Odası (imalat ve sektörel PMI), İstanbul Ticaret Odası (İstanbul TÜFE). Her gösterge için kaynak kuruluşun son yayımladığı dönem esas alındı. Bilgilendirme amaçlıdır; yatırım tavsiyesi değildir."
+  "kaynak": "Kaynaklar: TÜİK (TÜFE, Yİ-ÜFE, GSYH, işgücü, ekonomik güven), TCMB (politika faizi, duyurular ve haftalık uluslararası rezervler; swap hariç net rezerv piyasa hesabı), T.C. Ticaret Bakanlığı (Kasım 2026 dış ticaret), İstanbul Sanayi Odası (imalat ve sektörel PMI), İstanbul Ticaret Odası (İstanbul TÜFE). Her gösterge için kaynak kuruluşun son yayımladığı dönem esas alındı. Bilgilendirme amaçlıdır; yatırım tavsiyesi değildir."
  },
  "en": {
   "etiket": "Türkiye Economic Outlook · December 2026 · Data published as of 8 December 2026",
@@ -952,10 +1105,159 @@
       "metin": "In demand forecasts, track consumer confidence together with actual sales volume, and check whether optimistic retail expectations are really turning into sales. Do not base staffing plans on headline unemployment alone: labour underutilisation is a complementary indicator for wage pressure and labour availability. The monthly rise in overall confidence is positive, but on its own it is not a broad-based recovery signal."
      }
     ]
+   },
+   {
+    "no": "05 · Central Bank reserves",
+    "baslik": "Reserves are melting fast, and swaps are filling the gap",
+    "genis": true,
+    "rezerv": true,
+    "bloklar": [
+     {
+      "tur": "tablo",
+      "basliklar": [
+       "Level, $ billion",
+       "Start of year",
+       "30 Oct",
+       "27 Nov"
+      ],
+      "satirlar": [
+       [
+        "Gross reserves",
+        "193.9",
+        "158.1",
+        "136.7"
+       ],
+       [
+        "· Gold",
+        "116.9",
+        "102.0",
+        "86.3"
+       ],
+       [
+        "· Foreign currency",
+        "77.0",
+        "56.1",
+        "50.3"
+       ],
+       [
+        "Net reserves",
+        "79.8",
+        "38.0",
+        "27.1"
+       ],
+       [
+        "Net excl. swaps",
+        "67.5",
+        "24.3",
+        "−0.1"
+       ]
+      ]
+     },
+     {
+      "tur": "tablo",
+      "basliklar": [
+       "Change, $ billion",
+       "One month",
+       "Year to date"
+      ],
+      "satirlar": [
+       [
+        "Gross reserves",
+        "−21.4",
+        "−57.2"
+       ],
+       [
+        "· Gold",
+        "−15.7",
+        "−30.6"
+       ],
+       [
+        "· Foreign currency",
+        "−5.8",
+        "−26.7"
+       ],
+       [
+        "Net reserves",
+        "−10.9",
+        "−52.7"
+       ],
+       [
+        "Net excl. swaps",
+        "−24.4",
+        "−67.6"
+       ]
+      ]
+     },
+     {
+      "tur": "cubuklar",
+      "gruplar": [
+       {
+        "ad": "Gross reserves ($ billion)",
+        "birim": "",
+        "ondalik": 1,
+        "ogeler": [
+         [
+          "Start of year",
+          193.9
+         ],
+         [
+          "30 Oct",
+          158.1
+         ],
+         [
+          "27 Nov",
+          136.7
+         ]
+        ],
+        "maks": 220
+       },
+       {
+        "ad": "Net reserves excl. swaps ($ billion)",
+        "birim": "",
+        "ondalik": 1,
+        "ogeler": [
+         [
+          "Start of year",
+          67.5
+         ],
+         [
+          "30 Oct",
+          24.3
+         ],
+         [
+          "27 Nov",
+          -0.1
+         ]
+        ],
+        "maks": 80
+       }
+      ]
+     },
+     {
+      "tur": "metin",
+      "metin": "The CBRT's gross reserves fell to $136.7 billion on 27 November, from $158.1 billion a month earlier and $193.9 billion at the start of the year. That is the lowest level since May 2024. Of the $21.4 billion lost over the past month, $15.7 billion came from gold and $5.8 billion from foreign currency."
+     },
+     {
+      "tur": "metin",
+      "metin": "The real signal is in net reserves excluding swaps. This measure stood at $67.5 billion at the start of the year and $24.3 billion a month ago; in the last week of November it slipped just below zero. That same week the CBRT resumed borrowing foreign currency from banks through swaps: the stock reached $12.6 billion on 27 November and passed $18 billion in the first week of December. As of 27 November, almost all of the net reserves consisted of swaps. The Central Bank has not run out of foreign currency, but it leans more and more on borrowed foreign currency."
+     },
+     {
+      "tur": "metin",
+      "metin": "On 26 November the CBRT paused its one-week repo auctions and raised the remuneration it pays on required reserves. In our view, these steps aim to curb demand for foreign currency by making lira funding more expensive."
+     },
+     {
+      "tur": "not",
+      "metin": "Gross, net, gold and foreign currency figures are CBRT data. The CBRT does not publish net reserves excluding swaps; the market calculates it by deducting the CBRT's swap liabilities from net reserves, so sources may differ slightly. The start-of-year value is the last weekly reading of 2025 (26 December)."
+     },
+     {
+      "tur": "yonetici",
+      "metin": "Currency risk has grown. Plan first-quarter import payments and foreign-currency debt instalments with at least two exchange-rate scenarios. Lira funding is getting more expensive, too. The pause in repo auctions raised banks' lira funding costs, and this may soon feed into loan rates and maturities. Stress-test financing costs upwards in your cash plan. Companies with a foreign-currency short position should price in hedging costs now. Watch net reserves excluding swaps every Thursday: if they stay negative and gross reserves keep falling, pressure on the lira will rise."
+     }
+    ]
    }
   ],
   "izleme": {
-   "no": "05 · Monetary policy and what to watch",
+   "no": "06 · Monetary policy and what to watch",
    "baslik": "What to watch next month",
    "giris": "On 22 October the CBRT cut the one-week repo rate from 37% to 36%; on 26 November it temporarily paused one-week repo auctions. The pause does not mean a new change in the policy rate; rate and liquidity decisions should be read separately.",
    "basliklar": [
@@ -980,13 +1282,17 @@
      "Changes in demand, wages and labour supply"
     ],
     [
+     "Net reserves excl. swaps (every Thursday)",
+     "Pressure on the lira and the CBRT's FX buffer"
+    ],
+    [
      "CBRT decisions and liquidity",
      "Financing costs and cash-flow planning"
     ]
    ],
    "genel": "Growth continues, but industry and investment are weak; the wider trade deficit and rising labour underutilisation show that fragility persists. The priority is to separate volume from price effects in sales, watch costs and cash flow closely, and assess energy, currency and financing risks through scenarios."
   },
-  "kaynak": "Sources: TurkStat (CPI, domestic PPI, GDP, labour force, economic confidence), CBRT (policy rate and announcements), Ministry of Trade (November 2026 foreign trade), Istanbul Chamber of Industry (manufacturing and sector PMI), Istanbul Chamber of Commerce (Istanbul CPI). Each indicator uses the latest period published by its source. For information only; not investment advice."
+  "kaynak": "Sources: TurkStat (CPI, domestic PPI, GDP, labour force, economic confidence), CBRT (policy rate, announcements and weekly international reserves; net reserves excluding swaps are a market calculation), Ministry of Trade (November 2026 foreign trade), Istanbul Chamber of Industry (manufacturing and sector PMI), Istanbul Chamber of Commerce (Istanbul CPI). Each indicator uses the latest period published by its source. For information only; not investment advice."
  },
  "ar": {
   "etiket": "آفاق الاقتصاد التركي · ديسمبر 2026 · بيانات منشورة حتى 8 ديسمبر 2026",
@@ -1442,10 +1748,159 @@
       "metin": "في توقعات الطلب، تابعوا ثقة المستهلك مع حجم المبيعات الفعلي، وتحققوا مما إذا كانت التوقعات المتفائلة في التجزئة تتحول فعلاً إلى مبيعات. لا تبنوا خطط التوظيف على البطالة المعلنة وحدها: فالقوى العاملة غير المستغلة مؤشر مكمّل لضغط الأجور وتوافر العمالة. الارتفاع الشهري في الثقة العامة إيجابي، لكنه وحده ليس إشارة إلى تعافٍ واسع."
      }
     ]
+   },
+   {
+    "no": "05 · احتياطيات البنك المركزي",
+    "baslik": "الاحتياطيات تتآكل بسرعة والمقايضات تسدّ الفجوة",
+    "genis": true,
+    "rezerv": true,
+    "bloklar": [
+     {
+      "tur": "tablo",
+      "basliklar": [
+       "المستوى، مليار دولار",
+       "بداية العام",
+       "30 أكتوبر",
+       "27 نوفمبر"
+      ],
+      "satirlar": [
+       [
+        "الاحتياطي الإجمالي",
+        "193.9",
+        "158.1",
+        "136.7"
+       ],
+       [
+        "· الذهب",
+        "116.9",
+        "102.0",
+        "86.3"
+       ],
+       [
+        "· العملات الأجنبية",
+        "77.0",
+        "56.1",
+        "50.3"
+       ],
+       [
+        "صافي الاحتياطي",
+        "79.8",
+        "38.0",
+        "27.1"
+       ],
+       [
+        "الصافي دون المقايضات",
+        "67.5",
+        "24.3",
+        "−0.1"
+       ]
+      ]
+     },
+     {
+      "tur": "tablo",
+      "basliklar": [
+       "التغيّر، مليار دولار",
+       "خلال شهر",
+       "منذ بداية العام"
+      ],
+      "satirlar": [
+       [
+        "الاحتياطي الإجمالي",
+        "−21.4",
+        "−57.2"
+       ],
+       [
+        "· الذهب",
+        "−15.7",
+        "−30.6"
+       ],
+       [
+        "· العملات الأجنبية",
+        "−5.8",
+        "−26.7"
+       ],
+       [
+        "صافي الاحتياطي",
+        "−10.9",
+        "−52.7"
+       ],
+       [
+        "الصافي دون المقايضات",
+        "−24.4",
+        "−67.6"
+       ]
+      ]
+     },
+     {
+      "tur": "cubuklar",
+      "gruplar": [
+       {
+        "ad": "الاحتياطي الإجمالي (مليار دولار)",
+        "birim": "",
+        "ondalik": 1,
+        "ogeler": [
+         [
+          "بداية العام",
+          193.9
+         ],
+         [
+          "30 أكتوبر",
+          158.1
+         ],
+         [
+          "27 نوفمبر",
+          136.7
+         ]
+        ],
+        "maks": 220
+       },
+       {
+        "ad": "صافي الاحتياطي باستثناء المقايضات (مليار دولار)",
+        "birim": "",
+        "ondalik": 1,
+        "ogeler": [
+         [
+          "بداية العام",
+          67.5
+         ],
+         [
+          "30 أكتوبر",
+          24.3
+         ],
+         [
+          "27 نوفمبر",
+          -0.1
+         ]
+        ],
+        "maks": 80
+       }
+      ]
+     },
+     {
+      "tur": "metin",
+      "metin": "تراجع الاحتياطي الإجمالي للبنك المركزي التركي إلى 136.7 مليار دولار في 27 نوفمبر، بعد أن كان 158.1 مليار دولار قبل شهر و193.9 مليار دولار في بداية العام، وهو أدنى مستوى منذ مايو 2024. ومن خسارة الشهر الأخير البالغة 21.4 مليار دولار، جاء 15.7 مليار دولار من بند الذهب و5.8 مليار دولار من بند العملات الأجنبية."
+     },
+     {
+      "tur": "metin",
+      "metin": "الإشارة الأهم في صافي الاحتياطي باستثناء المقايضات. فقد كان 67.5 مليار دولار في بداية العام و24.3 مليار دولار قبل شهر، ثم نزل في الأسبوع الأخير من نوفمبر إلى ما دون الصفر بقليل. وفي الأسبوع نفسه عاد البنك المركزي إلى اقتراض العملات الأجنبية من البنوك عبر المقايضات، فبلغ هذا الرصيد 12.6 مليار دولار في 27 نوفمبر وتجاوز 18 مليار دولار في الأسبوع الأول من ديسمبر. وحتى 27 نوفمبر كان صافي الاحتياطي يتكوّن كله تقريباً من المقايضات. لم تنفد العملات الأجنبية لدى البنك المركزي، لكنه يعتمد أكثر فأكثر على عملات مقترضة."
+     },
+     {
+      "tur": "metin",
+      "metin": "في 26 نوفمبر علّق البنك المركزي مزادات الريبو لأجل أسبوع ورفع العائد الذي يدفعه على الاحتياطيات الإلزامية. ونرى أن هذه الخطوات تهدف إلى كبح الطلب على العملات الأجنبية عبر رفع تكلفة التمويل بالليرة."
+     },
+     {
+      "tur": "not",
+      "metin": "أرقام الاحتياطي الإجمالي والصافي والذهب والعملات الأجنبية بيانات البنك المركزي التركي. ولا ينشر البنك صافي الاحتياطي باستثناء المقايضات، بل تحسبه الأسواق بطرح التزامات المقايضة من صافي الاحتياطي، لذا قد تختلف المصادر قليلاً. قيمة بداية العام هي آخر قراءة أسبوعية لعام 2025 (26 ديسمبر)."
+     },
+     {
+      "tur": "yonetici",
+      "metin": "ازدادت مخاطر سعر الصرف. خطّطوا لمدفوعات الاستيراد وأقساط الديون بالعملات الأجنبية في الربع الأول وفق سيناريوهين على الأقل لسعر الصرف. كما أن التمويل بالليرة يزداد كلفة؛ فتعليق مزادات الريبو رفع تكلفة تمويل البنوك بالليرة، وقد ينعكس ذلك قريباً على أسعار القروض وآجالها. اختبروا تكلفة التمويل في خطة النقد على افتراض ارتفاعها. وعلى الشركات التي لديها مركز مكشوف بالعملات الأجنبية أن تحتسب تكلفة التحوّط من الآن. تابعوا كل يوم خميس صافي الاحتياطي باستثناء المقايضات: إذا بقي سالباً واستمر تراجع الاحتياطي الإجمالي، سيزداد الضغط على الليرة."
+     }
+    ]
    }
   ],
   "izleme": {
-   "no": "05 · السياسة النقدية وما يجب متابعته",
+   "no": "06 · السياسة النقدية وما يجب متابعته",
    "baslik": "ماذا نتابع في الشهر المقبل؟",
    "giris": "خفّض البنك المركزي التركي في 22 أكتوبر سعر الريبو لأسبوع من 37% إلى 36%، وفي 26 نوفمبر أوقف مزادات الريبو لأسبوع مؤقتاً. هذا التوقف لا يعني تغييراً جديداً في سعر الفائدة؛ وتُقرأ قرارات الفائدة والسيولة كلٌّ على حدة.",
    "basliklar": [
@@ -1470,12 +1925,16 @@
      "التغير في الطلب والأجور وعرض العمل"
     ],
     [
+     "صافي الاحتياطي باستثناء المقايضات (كل خميس)",
+     "الضغط على الليرة وهامش العملات الأجنبية لدى البنك المركزي"
+    ],
+    [
      "قرارات البنك المركزي والسيولة",
      "تكلفة التمويل وتخطيط التدفق النقدي"
     ]
    ],
    "genel": "النمو مستمر، لكن الصناعة والاستثمار ضعيفان؛ واتساع العجز التجاري وارتفاع القوى العاملة غير المستغلة يدلّان على استمرار الهشاشة. الأولوية: فصل أثر الحجم عن أثر السعر في المبيعات، ومتابعة التكاليف والتدفق النقدي عن قرب، وتقييم مخاطر الطاقة والصرف والتمويل عبر السيناريوهات."
   },
-  "kaynak": "المصادر: معهد الإحصاء التركي (أسعار المستهلك والمنتجين، الناتج المحلي، القوى العاملة، الثقة الاقتصادية)، البنك المركزي التركي (سعر الفائدة والإعلانات)، وزارة التجارة (التجارة الخارجية نوفمبر 2026)، غرفة صناعة إسطنبول (مؤشر مديري المشتريات الصناعي والقطاعي)، غرفة تجارة إسطنبول (أسعار المستهلك في إسطنبول). اعتُمدت آخر فترة نشرها المصدر لكل مؤشر. للعلم فقط؛ ليست نصيحة استثمارية."
+  "kaynak": "المصادر: معهد الإحصاء التركي (أسعار المستهلك والمنتجين، الناتج المحلي، القوى العاملة، الثقة الاقتصادية)، البنك المركزي التركي (سعر الفائدة والإعلانات والاحتياطيات الدولية الأسبوعية؛ صافي الاحتياطي باستثناء المقايضات حساب السوق)، وزارة التجارة (التجارة الخارجية نوفمبر 2026)، غرفة صناعة إسطنبول (مؤشر مديري المشتريات الصناعي والقطاعي)، غرفة تجارة إسطنبول (أسعار المستهلك في إسطنبول). اعتُمدت آخر فترة نشرها المصدر لكل مؤشر. للعلم فقط؛ ليست نصيحة استثمارية."
  }
 }
