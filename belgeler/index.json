@@ -1,14 +1,18 @@
 {
  "surum": 1,
- "pdf_kok": "https://cdn.jsdelivr.net/gh/cempro-ai/hcbc-medya@082f375/belgeler/",
+ "pdf_kok": "https://cdn.jsdelivr.net/gh/cempro-ai/hcbc-medya@d1f6da9/belgeler/",
  "guncelleme": "2026-12-17",
  "not": "Site bu listeyi okur (5 dk önbellek). Sıra = raftaki sıra; one=true büyük gösterilir. Yeni belge: öğe ekle, PDF koy.",
  "belgeler": [
   {
    "id": "kitapcik",
-   "surum": "v9",
+   "surum": {
+    "tr": "editoryal v4",
+    "en": "v9",
+    "ar": "v9"
+   },
    "ad": {
-    "tr": "Doğru Teşhis kitapçığı",
+    "tr": "Doğru Destek kitapçığı",
     "en": "The Right Diagnosis booklet",
     "ar": "كتيّب «التشخيص الصحيح»"
    },
@@ -18,18 +22,18 @@
     "ar": "16 صفحة: التشخيص والدعم المباشر والأدوات والتدريب والإرشاد ومن نحن."
    },
    "pdf": {
-    "tr": "HCBC_Kitapcik_Dogru_Teshis_v9_dijital.pdf",
+    "tr": "HCBC_Kitapcik_Dogru_Destek_v4_dijital.pdf",
     "en": "HCBC_Kitapcik_Dogru_Teshis_v9_EN_dijital.pdf",
     "ar": "HCBC_Kitapcik_Dogru_Teshis_v9_AR_dijital.pdf"
    },
    "boyut": {
-    "tr": 931244,
+    "tr": 1894090,
     "en": 912131,
     "ar": 1070480
    },
    "one": true,
    "kapak": {
-    "tr": "kapak-kitapcik.webp",
+    "tr": "kapak-kitapcik-dd.webp",
     "en": "kapak-kitapcik-en.webp",
     "ar": "kapak-kitapcik-ar.webp"
    }
