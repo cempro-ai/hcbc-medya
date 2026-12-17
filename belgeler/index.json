@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "pdf_kok": "https://cdn.jsdelivr.net/gh/cempro-ai/hcbc-medya@f3d9a1c/belgeler/",
+ "pdf_kok": "https://cdn.jsdelivr.net/gh/cempro-ai/hcbc-medya@c129050/belgeler/",
  "guncelleme": "2026-12-17",
  "not": "Site bu listeyi okur (5 dk önbellek). Sıra = raftaki sıra; one=true büyük gösterilir. Yeni belge: öğe ekle, PDF koy.",
  "belgeler": [
@@ -23,9 +23,9 @@
     "ar": "HCBC_Kitapcik_Dogru_Destek_v4_AR_dijital.pdf"
    },
    "boyut": {
-    "tr": 1894090,
-    "en": 1848072,
-    "ar": 1876092
+    "tr": 1872339,
+    "en": 1829957,
+    "ar": 1858397
    },
    "one": true,
    "kapak": {
