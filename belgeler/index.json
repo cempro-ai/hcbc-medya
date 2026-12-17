@@ -1,0 +1,133 @@
+{
+ "surum": 1,
+ "guncelleme": "2026-12-17",
+ "not": "Site bu listeyi okur (5 dk önbellek). Sıra = raftaki sıra; one=true büyük gösterilir. Yeni belge: öğe ekle, PDF koy.",
+ "belgeler": [
+  {
+   "id": "kitapcik",
+   "surum": "v9",
+   "ad": {
+    "tr": "Doğru Teşhis kitapçığı",
+    "en": "The Right Diagnosis booklet",
+    "ar": "كتيّب «التشخيص الصحيح»"
+   },
+   "m": {
+    "tr": "16 sayfa: teşhis, doğrudan destek, araçlar, eğitim ve mentorluk, biz kimiz.",
+    "en": "16 pages: diagnosis, direct support, tools, training and mentoring, about us.",
+    "ar": "16 صفحة: التشخيص والدعم المباشر والأدوات والتدريب والإرشاد ومن نحن."
+   },
+   "pdf": {
+    "tr": "HCBC_Kitapcik_Dogru_Teshis_v9_dijital.pdf",
+    "en": "HCBC_Kitapcik_Dogru_Teshis_v9_EN_dijital.pdf",
+    "ar": "HCBC_Kitapcik_Dogru_Teshis_v9_AR_dijital.pdf"
+   },
+   "boyut": {
+    "tr": 931244,
+    "en": 912131,
+    "ar": 1070480
+   },
+   "one": true,
+   "kapak": {
+    "tr": "kapak-kitapcik.webp",
+    "en": "kapak-kitapcik-en.webp",
+    "ar": "kapak-kitapcik-ar.webp"
+   }
+  },
+  {
+   "id": "brosur",
+   "surum": "v3",
+   "ad": {
+    "tr": "Broşür",
+    "en": "Brochure",
+    "ar": "النشرة التعريفية"
+   },
+   "m": {
+    "tr": "Bütün hizmetlerimizin kısa özeti; üç kırımlı.",
+    "en": "A short summary of all our services; tri-fold.",
+    "ar": "ملخص قصير لجميع خدماتنا، مطوية من ثلاثة أجزاء."
+   },
+   "pdf": {
+    "tr": "HCBC_Brosur_3Kirim_v3_dijital.pdf",
+    "en": "HCBC_Brosur_3Kirim_v3_EN_dijital.pdf",
+    "ar": "HCBC_Brosur_3Kirim_v3_AR_dijital.pdf"
+   },
+   "boyut": {
+    "tr": 932261,
+    "en": 918631,
+    "ar": 967964
+   }
+  },
+  {
+   "id": "sefha",
+   "surum": "v5",
+   "ad": {
+    "tr": "SEFHA OHC™ yaprağı",
+    "en": "SEFHA OHC™ sheet",
+    "ar": "ورقة SEFHA OHC™"
+   },
+   "m": {
+    "tr": "Dört soru, beş adım ve teslim edilen set; iki sayfa.",
+    "en": "Four questions, five steps and the delivered set; two pages.",
+    "ar": "أربعة أسئلة وخمس خطوات والمجموعة المسلَّمة، في صفحتين."
+   },
+   "pdf": {
+    "tr": "HCBC_Yaprak_SEFHA_OHC_v5_dijital.pdf",
+    "en": "HCBC_Yaprak_SEFHA_OHC_v5_EN_dijital.pdf",
+    "ar": "HCBC_Yaprak_SEFHA_OHC_v5_AR_dijital.pdf"
+   },
+   "boyut": {
+    "tr": 305751,
+    "en": 287691,
+    "ar": 334625
+   }
+  },
+  {
+   "id": "araclar",
+   "surum": "v5",
+   "ad": {
+    "tr": "Araçlar yaprağı",
+    "en": "Tools sheet",
+    "ar": "ورقة الأدوات"
+   },
+   "m": {
+    "tr": "Rota, Pusula ve Denge; iki sayfa.",
+    "en": "Rota, Pusula and Denge; two pages.",
+    "ar": "Rota وPusula وDenge، في صفحتين."
+   },
+   "pdf": {
+    "tr": "HCBC_Yaprak_Araclar_v5_dijital.pdf",
+    "en": "HCBC_Yaprak_Araclar_v5_EN_dijital.pdf",
+    "ar": "HCBC_Yaprak_Araclar_v5_AR_dijital.pdf"
+   },
+   "boyut": {
+    "tr": 336600,
+    "en": 323843,
+    "ar": 369302
+   }
+  },
+  {
+   "id": "egitim",
+   "surum": "v5",
+   "ad": {
+    "tr": "Eğitim & Mentorluk yaprağı",
+    "en": "Training & Mentoring sheet",
+    "ar": "ورقة التدريب والإرشاد"
+   },
+   "m": {
+    "tr": "Yedi eğitim ve beş mentorluk programı; iki sayfa.",
+    "en": "Seven training and five mentoring programmes; two pages.",
+    "ar": "سبعة برامج تدريب وخمسة برامج إرشاد، في صفحتين."
+   },
+   "pdf": {
+    "tr": "HCBC_Yaprak_Egitim_Mentorluk_v5_dijital.pdf",
+    "en": "HCBC_Yaprak_Egitim_Mentorluk_v5_EN_dijital.pdf",
+    "ar": "HCBC_Yaprak_Egitim_Mentorluk_v5_AR_dijital.pdf"
+   },
+   "boyut": {
+    "tr": 326482,
+    "en": 310712,
+    "ar": 341996
+   }
+  }
+ ]
+}
