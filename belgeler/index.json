@@ -1,5 +1,6 @@
 {
  "surum": 1,
+ "pdf_kok": "https://cdn.jsdelivr.net/gh/cempro-ai/hcbc-medya@082f375/belgeler/",
  "guncelleme": "2026-12-17",
  "not": "Site bu listeyi okur (5 dk önbellek). Sıra = raftaki sıra; one=true büyük gösterilir. Yeni belge: öğe ekle, PDF koy.",
  "belgeler": [
