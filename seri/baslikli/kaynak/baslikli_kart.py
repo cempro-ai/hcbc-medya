@@ -1,5 +1,6 @@
 # Başlıklı sabit seri kartı (Cem 19.12.2026 onay: "yeni kart dizaynımız böyle olsun, bütün serilerimiz böyle çıksın").
 # Düzen A: üstte seri adı (+no) Oswald gri, iri başlık Anton, alt cümle Source Serif 4 italik; bakır #b07a55; kart ölçüsü ve çizim aynı.
+# v2 (19.12.2026): sol alt logo/açılım kaldırıldı, slogan "Doğru odaklı destek, sağlıklı yarın." (EN'de de Türkçe slogan, eski kartlarla aynı).
 # Kullanım: python3 baslikli_kart.py <seri: okumalar|vaka|gosterge|yanilgi> <dil: tr|en|ig> "<başlık>" "<alt cümle veya boş>" [no] <çıktı.png>
 # Başlık 104px'ten başlar, sığmazsa kendiliğinden küçülür. LinkedIn 1200x628, IG 1200x640.
 import sys, re, os, subprocess, tempfile, html
@@ -20,6 +21,9 @@ def kur(seri, dil, baslik, alt, no=None):
     sag = '<div class="sag"><div class="ust">%s</div><h1 id="b" style="font-size:104px;line-height:1.04;margin-top:30px">%s</h1>%s</div>' % (
         html.escape(ust), b, ('<h2 id="a" style="margin-top:22px;font-size:30px">%s</h2>' % html.escape(alt)) if alt else '')
     t = re.sub(r'<div class="sag">.*?</div><div class="bant">', lambda m: sag + '<div class="bant">', t, count=1, flags=re.S)
+    # Cem 19.12.2026: sol alt boş (logo ve açılım yok), sağ alt slogan yeni motto
+    t = re.sub(r'<div class="bl">.*?</span></div>', '<div class="bl"></div>', t, count=1, flags=re.S)
+    t = t.replace('<i>Doğru teşhis, sağlıklı yarın.</i>', '<i>Doğru odaklı destek, sağlıklı yarın.</i>')
     if dil == 'en': t = t.replace('<html lang="tr">', '<html lang="en">')
     if dil == 'ig':
         t = t.replace('height:628px', 'height:640px').replace('top:64px', 'top:70px').replace('bottom:36px', 'bottom:42px')
