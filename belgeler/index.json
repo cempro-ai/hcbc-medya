@@ -1,12 +1,12 @@
 {
  "surum": 1,
- "pdf_kok": "https://cdn.jsdelivr.net/gh/cempro-ai/hcbc-medya@c129050/belgeler/",
- "guncelleme": "2026-12-17",
+ "pdf_kok": "https://cdn.jsdelivr.net/gh/cempro-ai/hcbc-medya@c0e7a15/belgeler/",
+ "guncelleme": "2026-12-19",
  "not": "Site bu listeyi okur (5 dk önbellek). Sıra = raftaki sıra; one=true büyük gösterilir. Yeni belge: öğe ekle, PDF koy.",
  "belgeler": [
   {
    "id": "kitapcik",
-   "surum": "editoryal v4",
+   "surum": "editoryal v5",
    "ad": {
     "tr": "Doğru Destek kitapçığı",
     "en": "The Right Support booklet",
@@ -18,25 +18,25 @@
     "ar": "16 صفحة: التشخيص والدعم المباشر والأدوات والتدريب والإرشاد ومن نحن."
    },
    "pdf": {
-    "tr": "HCBC_Kitapcik_Dogru_Destek_v4_dijital.pdf",
-    "en": "HCBC_Kitapcik_Dogru_Destek_v4_EN_dijital.pdf",
-    "ar": "HCBC_Kitapcik_Dogru_Destek_v4_AR_dijital.pdf"
+    "tr": "HCBC_Kitapcik_Dogru_Destek_v5_dijital.pdf",
+    "en": "HCBC_Kitapcik_Dogru_Destek_v5_EN_dijital.pdf",
+    "ar": "HCBC_Kitapcik_Dogru_Destek_v5_AR_dijital.pdf"
    },
    "boyut": {
-    "tr": 1872339,
-    "en": 1829957,
-    "ar": 1858397
+    "tr": 1915316,
+    "en": 1904046,
+    "ar": 1920638
    },
    "one": true,
    "kapak": {
-    "tr": "kapak-kitapcik-dd.webp",
-    "en": "kapak-kitapcik-dd-en.webp",
-    "ar": "kapak-kitapcik-dd-ar.webp"
+    "tr": "kapak-kitapcik-dd5.webp",
+    "en": "kapak-kitapcik-dd5-en.webp",
+    "ar": "kapak-kitapcik-dd5-ar.webp"
    }
   },
   {
    "id": "brosur",
-   "surum": "v3",
+   "surum": "v4",
    "ad": {
     "tr": "Broşür",
     "en": "Brochure",
@@ -48,19 +48,19 @@
     "ar": "ملخص قصير لجميع خدماتنا، مطوية من ثلاثة أجزاء."
    },
    "pdf": {
-    "tr": "HCBC_Brosur_3Kirim_v3_dijital.pdf",
-    "en": "HCBC_Brosur_3Kirim_v3_EN_dijital.pdf",
-    "ar": "HCBC_Brosur_3Kirim_v3_AR_dijital.pdf"
+    "tr": "HCBC_Brosur_3Kirim_v4_dijital.pdf",
+    "en": "HCBC_Brosur_3Kirim_v4_EN_dijital.pdf",
+    "ar": "HCBC_Brosur_3Kirim_v4_AR_dijital.pdf"
    },
    "boyut": {
-    "tr": 932261,
-    "en": 918631,
-    "ar": 967964
+    "tr": 1154141,
+    "en": 1141799,
+    "ar": 1178555
    }
   },
   {
    "id": "sefha",
-   "surum": "v5",
+   "surum": "v6",
    "ad": {
     "tr": "SEFHA OHC™ yaprağı",
     "en": "SEFHA OHC™ sheet",
@@ -72,19 +72,19 @@
     "ar": "أربعة أسئلة وخمس خطوات والمجموعة المسلَّمة، في صفحتين."
    },
    "pdf": {
-    "tr": "HCBC_Yaprak_SEFHA_OHC_v5_dijital.pdf",
-    "en": "HCBC_Yaprak_SEFHA_OHC_v5_EN_dijital.pdf",
-    "ar": "HCBC_Yaprak_SEFHA_OHC_v5_AR_dijital.pdf"
+    "tr": "HCBC_Yaprak_SEFHA_OHC_v6_dijital.pdf",
+    "en": "HCBC_Yaprak_SEFHA_OHC_v6_EN_dijital.pdf",
+    "ar": "HCBC_Yaprak_SEFHA_OHC_v6_AR_dijital.pdf"
    },
    "boyut": {
-    "tr": 305751,
-    "en": 287691,
-    "ar": 334625
+    "tr": 316858,
+    "en": 295489,
+    "ar": 326709
    }
   },
   {
    "id": "araclar",
-   "surum": "v5",
+   "surum": "v6",
    "ad": {
     "tr": "Araçlar yaprağı",
     "en": "Tools sheet",
@@ -96,19 +96,19 @@
     "ar": "Rota وPusula وDenge، في صفحتين."
    },
    "pdf": {
-    "tr": "HCBC_Yaprak_Araclar_v5_dijital.pdf",
-    "en": "HCBC_Yaprak_Araclar_v5_EN_dijital.pdf",
-    "ar": "HCBC_Yaprak_Araclar_v5_AR_dijital.pdf"
+    "tr": "HCBC_Yaprak_Araclar_v6_dijital.pdf",
+    "en": "HCBC_Yaprak_Araclar_v6_EN_dijital.pdf",
+    "ar": "HCBC_Yaprak_Araclar_v6_AR_dijital.pdf"
    },
    "boyut": {
-    "tr": 336600,
-    "en": 323843,
-    "ar": 369302
+    "tr": 337705,
+    "en": 325780,
+    "ar": 369735
    }
   },
   {
    "id": "egitim",
-   "surum": "v5",
+   "surum": "v6",
    "ad": {
     "tr": "Eğitim & Mentorluk yaprağı",
     "en": "Training & Mentoring sheet",
@@ -120,14 +120,14 @@
     "ar": "سبعة برامج تدريب وخمسة برامج إرشاد، في صفحتين."
    },
    "pdf": {
-    "tr": "HCBC_Yaprak_Egitim_Mentorluk_v5_dijital.pdf",
-    "en": "HCBC_Yaprak_Egitim_Mentorluk_v5_EN_dijital.pdf",
-    "ar": "HCBC_Yaprak_Egitim_Mentorluk_v5_AR_dijital.pdf"
+    "tr": "HCBC_Yaprak_Egitim_Mentorluk_v6_dijital.pdf",
+    "en": "HCBC_Yaprak_Egitim_Mentorluk_v6_EN_dijital.pdf",
+    "ar": "HCBC_Yaprak_Egitim_Mentorluk_v6_AR_dijital.pdf"
    },
    "boyut": {
-    "tr": 326482,
-    "en": 310712,
-    "ar": 341996
+    "tr": 335865,
+    "en": 317969,
+    "ar": 342674
    }
   }
  ]
