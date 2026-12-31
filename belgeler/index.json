@@ -10,12 +10,14 @@
    "ad": {
     "tr": "Doğru Destek kitapçığı",
     "en": "The Right Support booklet",
-    "ar": "كتيّب «الدعم الصحيح»"
+    "ar": "كتيّب «الدعم الصحيح»",
+    "ja": "冊子「正しい支援」（英語）"
    },
    "m": {
     "tr": "16 sayfa: teşhis, doğrudan destek, araçlar, eğitim ve mentorluk, biz kimiz.",
     "en": "16 pages: diagnosis, direct support, tools, training and mentoring, about us.",
-    "ar": "16 صفحة: التشخيص والدعم المباشر والأدوات والتدريب والإرشاد ومن نحن."
+    "ar": "16 صفحة: التشخيص والدعم المباشر والأدوات والتدريب والإرشاد ومن نحن.",
+    "ja": "16ページ：診断、個別支援、ツール、研修とメンタリング、私たちについて。"
    },
    "pdf": {
     "tr": "HCBC_Kitapcik_Dogru_Destek_v5_dijital.pdf",
@@ -40,12 +42,14 @@
    "ad": {
     "tr": "Broşür",
     "en": "Brochure",
-    "ar": "النشرة التعريفية"
+    "ar": "النشرة التعريفية",
+    "ja": "パンフレット（英語）"
    },
    "m": {
     "tr": "Bütün hizmetlerimizin kısa özeti; üç kırımlı.",
     "en": "A short summary of all our services; tri-fold.",
-    "ar": "ملخص قصير لجميع خدماتنا، مطوية من ثلاثة أجزاء."
+    "ar": "ملخص قصير لجميع خدماتنا، مطوية من ثلاثة أجزاء.",
+    "ja": "サービス全体の短いまとめ。三つ折り。"
    },
    "pdf": {
     "tr": "HCBC_Brosur_3Kirim_v4_dijital.pdf",
@@ -64,12 +68,14 @@
    "ad": {
     "tr": "SEFHA OHC™ yaprağı",
     "en": "SEFHA OHC™ sheet",
-    "ar": "ورقة SEFHA OHC™"
+    "ar": "ورقة SEFHA OHC™",
+    "ja": "SEFHA OHC™ リーフレット（英語）"
    },
    "m": {
     "tr": "Dört soru, beş adım ve teslim edilen set; iki sayfa.",
     "en": "Four questions, five steps and the delivered set; two pages.",
-    "ar": "أربعة أسئلة وخمس خطوات والمجموعة المسلَّمة، في صفحتين."
+    "ar": "أربعة أسئلة وخمس خطوات والمجموعة المسلَّمة، في صفحتين.",
+    "ja": "四つの問い、五つの段階、お渡しする一式。2ページ。"
    },
    "pdf": {
     "tr": "HCBC_Yaprak_SEFHA_OHC_v6_dijital.pdf",
@@ -88,12 +94,14 @@
    "ad": {
     "tr": "Araçlar yaprağı",
     "en": "Tools sheet",
-    "ar": "ورقة الأدوات"
+    "ar": "ورقة الأدوات",
+    "ja": "ツールのリーフレット（英語）"
    },
    "m": {
     "tr": "Rota, Pusula ve Denge; iki sayfa.",
     "en": "Rota, Pusula and Denge; two pages.",
-    "ar": "Rota وPusula وDenge، في صفحتين."
+    "ar": "Rota وPusula وDenge، في صفحتين.",
+    "ja": "Rota、Pusula、Denge。2ページ。"
    },
    "pdf": {
     "tr": "HCBC_Yaprak_Araclar_v6_dijital.pdf",
@@ -112,12 +120,14 @@
    "ad": {
     "tr": "Eğitim & Mentorluk yaprağı",
     "en": "Training & Mentoring sheet",
-    "ar": "ورقة التدريب والإرشاد"
+    "ar": "ورقة التدريب والإرشاد",
+    "ja": "研修・メンタリングのリーフレット（英語）"
    },
    "m": {
     "tr": "Yedi eğitim ve beş mentorluk programı; iki sayfa.",
     "en": "Seven training and five mentoring programmes; two pages.",
-    "ar": "سبعة برامج تدريب وخمسة برامج إرشاد، في صفحتين."
+    "ar": "سبعة برامج تدريب وخمسة برامج إرشاد، في صفحتين.",
+    "ja": "七つの研修と五つのメンタリングプログラム。2ページ。"
    },
    "pdf": {
     "tr": "HCBC_Yaprak_Egitim_Mentorluk_v6_dijital.pdf",
