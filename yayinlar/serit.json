@@ -1,0 +1,20 @@
+{
+ "id": "yeni-yil-2027",
+ "basla": "2026-12-31",
+ "bitis": "2027-01-03",
+ "tr": [
+  {"etiket": "2027", "metin": "Mutlu yıllar."},
+  {"etiket": "SHOSHIN", "metin": "Zen geleneğinde, deneyim biriktikçe de bir işe ilk kez bakılan günün merakını korumak demek."},
+  {"etiket": "HCBC", "metin": "Yeni yıla biz de o merakla giriyoruz. 2027 size sağlıklı ve huzurlu bir yıl olsun."}
+ ],
+ "en": [
+  {"etiket": "2027", "metin": "Happy New Year."},
+  {"etiket": "SHOSHIN", "metin": "In Zen, it means keeping the curiosity of the day we first faced something, however much experience we gather."},
+  {"etiket": "HCBC", "metin": "We enter the new year with that same curiosity. May 2027 be a healthy and peaceful year for you."}
+ ],
+ "ar": [
+  {"etiket": "2027", "metin": "كل عام وأنتم بخير."},
+  {"etiket": "شوشين", "metin": "في تقاليد الزن، أن نحافظ على فضول اليوم الأول الذي نظرنا فيه إلى عملٍ ما، مهما تراكمت خبرتنا."},
+  {"etiket": "HCBC", "metin": "ندخل العام الجديد بذلك الفضول نفسه. نتمنى لكم عام 2027 عاماً ملؤه الصحة والطمأنينة."}
+ ]
+}
